@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+
+# Model weights & large local datasets (uncomment if >100MB)
+# *.pt
+# *.h5
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

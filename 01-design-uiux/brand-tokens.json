@@ -1,0 +1,19 @@
+{
+  "colors": {
+    "espresso": "#1D1612",
+    "roast": "#2F231C",
+    "mocha": "#523E32",
+    "caramel": "#B56B3B",
+    "caramelLight": "#DFAA84",
+    "latte": "#F8F6F3",
+    "cream": "#EFECE7",
+    "milk": "#FFFFFF",
+    "borderWarm": "#E2DBD2",
+    "matcha": "#24614A",
+    "matchaBg": "#EBF4F0"
+  },
+  "typography": {
+    "arabic": "IBM Plex Sans Arabic",
+    "latinAndNumbers": "Inter"
+  }
+}

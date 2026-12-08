@@ -1,0 +1,2607 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Startup Café Egypt — خطة التنفيذ الكاملة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --espresso: #1D1612;
+      --roast: #2F231C;
+      --mocha: #523E32;
+      --caramel: #B56B3B;
+      --caramel-light: #DFAA84;
+      --latte: #F8F6F3;
+      --cream: #EFECE7;
+      --milk: #FFFFFF;
+      --border-warm: #E2DBD2;
+      --border-subtle: #ECE7E0;
+      --text-main: #1F1916;
+      --text-muted: #66584E;
+      --matcha: #24614A;
+      --matcha-bg: #EBF4F0;
+      --amber-bg: #FAF3EB;
+      --nn-purple: #4E3563;
+      --nn-bg: #F3EFF7;
+      --blue-tag: #234B6E;
+      --blue-bg: #ECF2F7;
+      --shadow-sm: 0 1px 2px rgba(24, 18, 14, 0.04);
+      --shadow-md: 0 4px 14px rgba(24, 18, 14, 0.06);
+      --radius-lg: 12px;
+      --radius-md: 9px;
+      --radius-sm: 6px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--latte);
+      color: var(--text-main);
+      font-family: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-variant-numeric: tabular-nums;
+    }
+
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+      letter-spacing: -0.015em;
+    }
+
+    /* Topbar */
+    .topbar {
+      background-color: var(--espresso);
+      color: var(--latte);
+      padding: 0.95rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand { display: flex; align-items: center; gap: 0.85rem; }
+
+    .brand-icon {
+      width: 38px; height: 38px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--caramel-light);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 { font-size: 1.12rem; font-weight: 700; color: #FFFFFF; line-height: 1.35; }
+    .brand-text p { font-size: 0.8rem; color: #B8ABA0; font-weight: 400; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 0.6rem; }
+
+    .lang-btn {
+      background: var(--caramel); color: #FFF; border: none;
+      padding: 0.44rem 0.95rem; border-radius: 7px;
+      font-family: inherit; font-weight: 600; font-size: 0.82rem;
+      cursor: pointer; transition: background 0.15s ease;
+    }
+    .lang-btn:hover { background: #A35D30; }
+
+    .reset-btn {
+      background: rgba(255, 255, 255, 0.06); color: #E5DDD5;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 0.42rem 0.85rem; border-radius: 7px;
+      font-family: inherit; font-weight: 500; font-size: 0.8rem; cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .reset-btn:hover { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.25); }
+
+    /* Container */
+    .container { max-width: 1360px; margin: 0 auto; padding: 1.75rem 1.5rem 4rem; }
+
+    /* Hero Grid */
+    .hero-grid {
+      display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.25rem; margin-bottom: 1.75rem;
+    }
+    @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--milk); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg); padding: 1.4rem; box-shadow: var(--shadow-sm);
+    }
+
+    .barista-box {
+      background: var(--milk);
+      border-right: 3px solid var(--caramel);
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    html[dir="ltr"] .barista-box {
+      border-right: 1px solid var(--border-warm);
+      border-left: 3px solid var(--caramel);
+    }
+
+    .barista-header { display: flex; align-items: flex-start; gap: 0.85rem; margin-bottom: 0.75rem; }
+
+    .barista-avatar {
+      width: 40px; height: 40px; border-radius: 8px;
+      background: var(--latte); color: var(--roast);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem; font-weight: 700; letter-spacing: 0.03em;
+      border: 1px solid var(--border-warm); flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .pill-row { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.95rem; }
+    .pill {
+      background: var(--latte); border: 1px solid var(--border-warm);
+      padding: 0.26rem 0.68rem; border-radius: 6px;
+      font-size: 0.77rem; font-weight: 600; color: var(--roast);
+    }
+
+    .security-note {
+      margin-top: 1rem; background: var(--amber-bg);
+      border: 1px solid #EBDAC6; padding: 0.7rem 0.9rem;
+      border-radius: var(--radius-sm); font-size: 0.83rem; color: var(--roast);
+    }
+
+    /* Progress Stats */
+    .stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-top: 0.9rem; }
+    .stat-item {
+      background: var(--latte); padding: 0.75rem 0.9rem;
+      border-radius: var(--radius-md); border: 1px solid var(--border-subtle);
+    }
+    .stat-val { font-size: 1.3rem; font-weight: 700; color: var(--espresso); line-height: 1.3; }
+    .stat-lbl { font-size: 0.77rem; color: var(--text-muted); font-weight: 500; margin-top: 0.15rem; }
+
+    .progress-bar-wrap {
+      width: 100%; height: 8px; background: var(--cream);
+      border-radius: 999px; overflow: hidden; margin-top: 0.65rem;
+    }
+    .progress-bar-fill {
+      height: 100%; background-color: var(--matcha);
+      width: 0%; transition: width 0.3s ease;
+    }
+
+    /* Component Architecture Map (Course Project Pillars) */
+    .pillars-section { margin-bottom: 1.75rem; }
+    .pillars-header { margin-bottom: 0.85rem; }
+    .pillars-header h2 { font-size: 1.08rem; font-weight: 700; color: var(--espresso); }
+    .pillars-header p { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.15rem; }
+
+    .pillars-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem;
+    }
+    @media (max-width: 1100px) { .pillars-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .pillars-grid { grid-template-columns: 1fr; } }
+
+    .pillar-card {
+      background: var(--milk); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md); padding: 1.05rem;
+      box-shadow: var(--shadow-sm); cursor: pointer;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .pillar-card:hover { border-color: var(--caramel); box-shadow: var(--shadow-md); }
+    .pillar-card.active-comp { border: 1.5px solid var(--espresso); background: #FCFBF9; }
+
+    .pillar-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.55rem; }
+    .code-chip {
+      font-family: 'Inter', monospace;
+      font-size: 0.72rem; font-weight: 700;
+      padding: 0.18rem 0.48rem;
+      border-radius: 5px;
+      background: var(--latte);
+      color: var(--espresso);
+      border: 1px solid var(--border-warm);
+      letter-spacing: 0.03em;
+    }
+    .track-mini-card.active .code-chip {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--caramel-light);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .pillar-badge {
+      font-size: 0.71rem; font-weight: 600; padding: 0.18rem 0.52rem;
+      border-radius: 5px;
+    }
+    .badge-nn { background: var(--nn-bg); color: var(--nn-purple); }
+    .badge-cls { background: var(--amber-bg); color: var(--roast); }
+    .badge-img { background: var(--matcha-bg); color: var(--matcha); }
+    .badge-js { background: var(--blue-bg); color: var(--blue-tag); }
+
+    .pillar-title { font-size: 0.95rem; font-weight: 700; color: var(--espresso); margin-bottom: 0.3rem; }
+    .pillar-desc { font-size: 0.81rem; color: var(--text-main); margin-bottom: 0.65rem; line-height: 1.6; }
+    .pillar-where {
+      background: var(--latte); padding: 0.45rem 0.6rem; border-radius: 5px;
+      font-size: 0.75rem; font-weight: 600; color: var(--mocha);
+      border: 1px solid var(--border-subtle);
+    }
+
+    /* Tracks Overview */
+    .tracks-overview {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.85rem; margin-bottom: 1.65rem;
+    }
+    @media (max-width: 1100px) { .tracks-overview { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .tracks-overview { grid-template-columns: 1fr; } }
+
+    .track-mini-card {
+      background: var(--milk); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md); padding: 0.9rem;
+      cursor: pointer; transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+    .track-mini-card:hover { box-shadow: var(--shadow-md); border-color: var(--caramel); }
+    .track-mini-card.active { background: var(--espresso); color: #FFF; border-color: var(--espresso); }
+    .track-mini-card.active .track-mini-sub { color: #C7BBB0; }
+
+    .track-mini-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.45rem; }
+    .track-badge {
+      font-size: 0.71rem; font-weight: 600; padding: 0.16rem 0.48rem;
+      border-radius: 5px; background: var(--cream); color: var(--roast);
+    }
+    .track-mini-card.active .track-badge { background: rgba(255,255,255,0.14); color: #FFF; }
+    .track-mini-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.15rem; }
+    .track-mini-sub { font-size: 0.75rem; color: var(--text-muted); }
+
+    /* Filter Bar */
+    .filter-bar {
+      background: var(--milk); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg); padding: 0.9rem 1.15rem; margin-bottom: 1.65rem;
+      display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;
+      justify-content: space-between; box-shadow: var(--shadow-sm);
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center; }
+
+    select, .search-input {
+      background: var(--latte); border: 1px solid var(--border-warm);
+      color: var(--text-main); padding: 0.46rem 0.8rem;
+      border-radius: var(--radius-sm); font-family: inherit;
+      font-size: 0.83rem; font-weight: 500; outline: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    select:focus, .search-input:focus { border-color: var(--caramel); background: var(--milk); }
+    .search-input { min-width: 230px; }
+
+    /* Week Section */
+    .week-section { margin-bottom: 2.25rem; }
+    .week-header {
+      background-color: var(--roast);
+      color: #FFF; padding: 0.85rem 1.25rem;
+      border-radius: var(--radius-md); margin-bottom: 1.1rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 0.5rem;
+      border-right: 3px solid var(--caramel);
+    }
+    html[dir="ltr"] .week-header {
+      border-right: none;
+      border-left: 3px solid var(--caramel);
+    }
+    .week-title { font-size: 1.02rem; font-weight: 700; }
+    .week-goal { font-size: 0.82rem; color: var(--caramel-light); font-weight: 500; }
+
+    .tasks-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; }
+    @media (max-width: 960px) { .tasks-grid { grid-template-columns: 1fr; } }
+
+    /* Task Card */
+    .task-card {
+      background: var(--milk); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg); padding: 1.3rem;
+      box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
+      gap: 0.8rem; transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .task-card:hover { border-color: #C7B9AA; box-shadow: var(--shadow-md); }
+    .task-card.completed { background: #FAFDFC; border-color: #A7CEBE; }
+
+    .task-card-header {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.75rem;
+    }
+
+    .task-tags { display: flex; flex-wrap: wrap; gap: 0.38rem; margin-bottom: 0.45rem; }
+    .tag-id {
+      font-family: 'Inter', monospace;
+      background: var(--cream); color: var(--espresso);
+      font-size: 0.71rem; font-weight: 700; padding: 0.18rem 0.5rem; border-radius: 5px;
+    }
+    .tag-track {
+      background: var(--espresso); color: #FFF;
+      font-size: 0.71rem; font-weight: 600; padding: 0.18rem 0.55rem; border-radius: 5px;
+    }
+    .tag-assignee {
+      background: var(--amber-bg); color: var(--roast);
+      border: 1px solid #EBDAC6;
+      font-size: 0.71rem; font-weight: 600; padding: 0.18rem 0.55rem; border-radius: 5px;
+    }
+    .tag-deadline {
+      background: var(--matcha-bg); color: var(--matcha);
+      font-size: 0.71rem; font-weight: 600; padding: 0.18rem 0.55rem; border-radius: 5px;
+    }
+    .tag-comp {
+      font-size: 0.71rem; font-weight: 600; padding: 0.18rem 0.55rem; border-radius: 5px;
+    }
+
+    .task-title { font-size: 1rem; font-weight: 700; color: var(--espresso); line-height: 1.45; }
+
+    .check-wrap {
+      display: flex; align-items: center; gap: 0.35rem; cursor: pointer;
+      user-select: none; background: var(--latte); padding: 0.3rem 0.62rem;
+      border-radius: 6px; border: 1px solid var(--border-warm);
+      font-size: 0.77rem; font-weight: 600; flex-shrink: 0;
+    }
+    .check-wrap input { accent-color: var(--matcha); width: 14px; height: 14px; cursor: pointer; }
+
+    /* Why this matters box */
+    .why-box {
+      background: #FBF8F4;
+      border-right: 3px solid var(--caramel);
+      border-radius: var(--radius-sm);
+      padding: 0.68rem 0.88rem;
+      font-size: 0.86rem;
+      color: var(--roast);
+    }
+    html[dir="ltr"] .why-box {
+      border-right: none;
+      border-left: 3px solid var(--caramel);
+    }
+    .why-box strong { color: var(--espresso); font-weight: 700; }
+
+    .detail-block {
+      background: var(--latte); border-radius: var(--radius-md);
+      padding: 0.78rem 0.92rem; border: 1px solid var(--border-subtle);
+    }
+    .detail-label {
+      font-size: 0.79rem; font-weight: 700; color: var(--mocha);
+      margin-bottom: 0.32rem; display: flex; align-items: center; gap: 0.35rem;
+    }
+    .detail-text { font-size: 0.87rem; color: var(--text-main); }
+
+    .steps-list, .output-list {
+      padding-inline-start: 1.25rem; font-size: 0.86rem; color: var(--text-main);
+    }
+    .steps-list li, .output-list li { margin-bottom: 0.28rem; }
+
+    /* Bulleted Output Box */
+    .output-block {
+      background: var(--matcha-bg);
+      border: 1px solid #C6E2D6;
+      border-radius: var(--radius-md);
+      padding: 0.82rem 0.95rem;
+    }
+    .output-block .detail-label { color: var(--matcha); }
+    .output-list li { font-weight: 500; color: #194534; }
+
+    .prep-box {
+      background: var(--amber-bg); border: 1px solid #EBDAC6;
+      border-radius: var(--radius-sm); padding: 0.62rem 0.85rem; font-size: 0.83rem;
+    }
+
+    .resources-box {
+      font-size: 0.81rem; color: var(--text-muted); background: #FAF9F7;
+      padding: 0.58rem 0.85rem; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .empty-state {
+      text-align: center; padding: 2.5rem; background: var(--milk);
+      border-radius: var(--radius-lg); border: 1px dashed var(--border-warm);
+      color: var(--text-muted); font-weight: 600;
+    }
+
+    footer {
+      text-align: center; padding: 1.75rem 1rem; color: var(--text-muted);
+      font-size: 0.82rem; border-top: 1px solid var(--border-warm); margin-top: 2.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon">SC</div>
+        <div class="brand-text">
+          <h1 id="ui-brand-title">Startup Café Egypt — خطة التنفيذ العملية</h1>
+          <p id="ui-brand-sub">منصة ويب بروح الكافيه تربط الستارت أبس والمواهب والمستثمرين في مصر • رؤية 2030</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="reset-btn" onclick="resetProgress()" id="ui-reset-btn">تصفير الإنجاز</button>
+        <button class="lang-btn" onclick="toggleLanguage()" id="ui-lang-btn">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero & Progress -->
+    <section class="hero-grid">
+      <div class="card barista-box">
+        <div>
+          <div class="barista-header">
+            <div class="barista-avatar">01</div>
+            <div>
+              <h2 style="font-size: 1.12rem; color: var(--espresso);" id="ui-philosophy-title">فكرة المشروع ببساطة: كافيه مفتوح + Feed ذكي + مشروع المادة</h2>
+              <span style="font-size: 0.8rem; color: var(--mocha); font-weight: 700;" id="ui-philosophy-sub">Web App • 5 تراكات • 5 أسابيع • 50 تاسك واضحين</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--text-main);" id="ui-philosophy-desc">
+            الموقع عبارة عن Social Feed عادي بس بألوان الكافيه الدافية. أول ما تدخل بيقابلك بوت الباريستا بمريلته وعليها اللوجو، يديك "منيو المكان" ويسيبك تختار براحتك: تتفاعل مع الستارت أبس، تعرض شغلك في ركن المواهب، أو توصل للمستثمرين والـ Accelerators. وفي النص شغال موديل Neural Network بيربط الناس ببعض وبيخدم كمشروع المادة.
+          </p>
+          <div class="pill-row" id="ui-pillars-row"></div>
+        </div>
+        <div class="security-note" id="ui-security-note"></div>
+      </div>
+
+      <div class="card">
+        <h3 style="font-size: 0.98rem; font-weight: 700; color: var(--espresso);" id="ui-progress-title">نسبة إنجاز التيم (5 أسابيع)</h3>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="overall-progress-fill"></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:0.8rem; margin-top:0.35rem; font-weight:700; color:var(--mocha);">
+          <span id="ui-progress-label">الإنجاز الكلي</span>
+          <span id="overall-progress-text">0% (0 / 50)</span>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-val">5</div>
+            <div class="stat-lbl" id="ui-stat-tracks">تراكات (4 زوجي + 1 إدارة)</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val">50</div>
+            <div class="stat-lbl" id="ui-stat-tasks">تاسك مقسم بخطوات ومخرجات</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val">4</div>
+            <div class="stat-lbl" id="ui-stat-pillars">أجزاء تقنية رئيسية (NN + AI + JS)</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val">Web App</div>
+            <div class="stat-lbl" id="ui-stat-platform">بيفتح بلينك سريع على أي جهاز</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Where Each Technical Part Lives (Neural Network, Classification, Image Processing, Frontend JS) -->
+    <section class="pillars-section">
+      <div class="pillars-header">
+        <h2 id="ui-map-title">خريطة أجزاء المشروع: كل جزء موجود في تاسكات إيه وأسابيع إيه؟</h2>
+        <p id="ui-map-sub">اضغط على أي جزء عشان تفلتر التاسكات الخاصة بيه فوراً وتشوف مكانه في الخطة:</p>
+      </div>
+      <div class="pillars-grid" id="pillars-grid-container"></div>
+    </section>
+
+    <!-- Tracks Quick Selector -->
+    <section class="tracks-overview" id="tracks-overview-container"></section>
+
+    <!-- Filter Controls -->
+    <section class="filter-bar">
+      <div class="filter-group">
+        <select id="filter-track" onchange="renderTasks()"></select>
+        <select id="filter-week" onchange="renderTasks()"></select>
+        <select id="filter-comp" onchange="renderTasks()"></select>
+        <select id="filter-member" onchange="renderTasks()"></select>
+        <select id="filter-status" onchange="renderTasks()"></select>
+      </div>
+      <input type="text" id="search-input" class="search-input" oninput="renderTasks()" placeholder="دور باسم التاسك أو الخطوات..." />
+    </section>
+
+    <!-- Tasks Container -->
+    <section id="tasks-container"></section>
+  </main>
+
+  <footer id="ui-footer">
+    Startup Café Egypt • خطة التنفيذ العملية • متوافقة مع رؤية مصر 2030 ومشروع المادة
+  </footer>
+
+  <script>
+    let currentLang = 'ar';
+    let completedTasks = JSON.parse(localStorage.getItem('startup_cafe_v2_done') || '{}');
+
+    const uiStrings = {
+      ar: {
+        brandTitle: "Startup Café Egypt — خطة التنفيذ العملية",
+        brandSub: "منصة ويب بروح الكافيه تربط الستارت أبس والمواهب والمستثمرين في مصر • رؤية 2030",
+        resetBtn: "تصفير الإنجاز",
+        langBtn: "English",
+        philosophyTitle: "فكرة المشروع ببساطة: كافيه مفتوح + Feed ذكي + مشروع المادة",
+        philosophySub: "Web App • 5 تراكات • 5 أسابيع • 50 تاسك واضحين",
+        philosophyDesc: "الموقع عبارة عن Social Feed عادي بس بألوان الكافيه الدافية. أول ما تدخل بيقابلك بوت الباريستا بمريلته وعليها اللوجو، يديك 'منيو المكان' ويسيبك تختار براحتك: تتفاعل مع الستارت أبس، تعرض شغلك في ركن المواهب، أو توصل للمستثمرين والـ Accelerators. وفي النص شغال موديل Neural Network بيربط الناس ببعض وبيخدم كمشروع المادة.",
+        pillars: [
+          "الابتكار وريادة الأعمال",
+          "تشغيل الشباب وتنمية المهارات",
+          "التحول الرقمي",
+          "كل محافظات مصر"
+        ],
+        securityNote: "<strong>بالنسبة للـ Security:</strong> في النسخة الأولى هنعتمد على تسجيل الدخول الجاهز والمؤمّن من Google و Supabase، وهنكتب في ملف المشروع إننا هنجيب متخصص Security يراجع السيرفرات قبل الإطلاق الكبير.",
+        progressTitle: "نسبة إنجاز التيم (5 أسابيع)",
+        progressLabel: "الإنجاز الكلي",
+        statTracks: "تراكات (4 زوجي + 1 إدارة)",
+        statTasks: "تاسك مقسم بخطوات ومخرجات",
+        statPillars: "أجزاء تقنية (NN + Classification + Images + JS)",
+        statPlatform: "Web App بيفتح بلينك سريع",
+        mapTitle: "خريطة أجزاء المشروع: كل جزء موجود في تاسكات إيه وأسابيع إيه؟",
+        mapSub: "اضغط على أي كارت من الـ 4 دول عشان يفلترلك التاسكات بتاعته فوراً:",
+        allTracks: "كل التراكات (5)",
+        allWeeks: "كل الأسابيع (5)",
+        allComps: "كل أجزاء المشروع",
+        allMembers: "كل الأعضاء",
+        memberA: "عضو أ (Member A)",
+        memberB: "عضو ب (Member B)",
+        memberLead: "قائد التراك (Lead)",
+        allStatus: "كل الحالات",
+        statusPending: "لسه شغالين عليه",
+        statusDone: "خلص ✓",
+        searchPlaceholder: "دور باسم التاسك أو الخطوات...",
+        lblWhy: "إيه لزمة التاسك ده؟",
+        lblRequired: "المطلوب تعمله:",
+        lblSteps: "خطوات التنفيذ (واحدة واحدة):",
+        lblOutput: "الـ Output المطلوب منك (متقسم نقط):",
+        lblPrep: "تستعد لإيه بعده:",
+        lblResources: "تذاكر منين:",
+        doneCheckbox: "خلص",
+        emptyState: "مفيش تاسكات مطابقة للفلتر اللي اخترته.",
+        footer: "Startup Café Egypt • خطة التنفيذ العملية • متوافقة مع رؤية مصر 2030 ومشروع المادة",
+        pairBadge: "تراك زوجي (2)",
+        soloBadge: "إدارة وبيزنس (1)"
+      },
+      en: {
+        brandTitle: "Startup Café Egypt — Practical Execution Plan",
+        brandSub: "Café-Inspired Web Platform Connecting Egyptian Startups, Talents & Investors • Vision 2030",
+        resetBtn: "Reset Progress",
+        langBtn: "عربي",
+        philosophyTitle: "Core Concept: Open Café UI + Smart Feed + Course Neural Network",
+        philosophySub: "Web App • 5 Tracks • 5 Weeks • 50 Clear Tasks",
+        philosophyDesc: "A familiar Social Feed styled with warm café colors. An AI Barista in a branded apron greets visitors with a 'Place Menu' without forcing roles: join startup discussions, showcase a talent portfolio, or reach investors. Under the hood, a Neural Network matches startups with talents and serves as the core course project.",
+        pillars: [
+          "Innovation & Entrepreneurship",
+          "Youth Employment & Skills",
+          "Digital Transformation",
+          "All Egyptian Governorates"
+        ],
+        securityNote: "<strong>Security Note:</strong> For the MVP, we rely on built-in managed OAuth (Google / Supabase Auth) and document hiring a dedicated Security Specialist before public scaling.",
+        progressTitle: "Team Progress (5 Weeks)",
+        progressLabel: "Overall Completion",
+        statTracks: "Tracks (4 Paired + 1 Mgmt)",
+        statTasks: "Tasks with Clear Steps & Outputs",
+        statPillars: "Core Tech Parts (NN + Classification + Images + JS)",
+        statPlatform: "Link-Shareable Web App",
+        mapTitle: "Project Component Map: Where Each Part Lives by Task & Week",
+        mapSub: "Click any of the 4 component cards below to filter its exact tasks:",
+        allTracks: "All Tracks (5)",
+        allWeeks: "All Weeks (5)",
+        allComps: "All Project Parts",
+        allMembers: "All Members",
+        memberA: "Member A",
+        memberB: "Member B",
+        memberLead: "Track Lead",
+        allStatus: "All Statuses",
+        statusPending: "In Progress",
+        statusDone: "Done ✓",
+        searchPlaceholder: "Search tasks or steps...",
+        lblWhy: "Why This Task Matters:",
+        lblRequired: "What You Need to Do:",
+        lblSteps: "Step-by-Step Execution:",
+        lblOutput: "Expected Output (Bullet Points):",
+        lblPrep: "Prep for Next Task:",
+        lblResources: "Study Resources:",
+        doneCheckbox: "Done",
+        emptyState: "No tasks match your selected filters.",
+        footer: "Startup Café Egypt • Practical Execution Plan • Aligned with Egypt Vision 2030 & Course Project",
+        pairBadge: "Paired Track (2)",
+        soloBadge: "Product & Business (1)"
+      }
+    };
+
+    const componentPillars = [
+      {
+        id: "NN",
+        badgeClass: "badge-nn",
+        icon: "NN",
+        badgeAr: "مشروع المادة الأساسي",
+        badgeEn: "Core Course Project",
+        titleAr: "1. جزء الـ Neural Network",
+        titleEn: "1. Neural Network Module",
+        descAr: "شبكة عصبية (MLP بـ PyTorch) بتتدرب على مهارات وتخصصات ومحافظات اليوزرز عشان تحسب نسبة التوافق وترشح أنسب المواهب للستارت أبس وتقترح بوستات مهمة.",
+        descEn: "A PyTorch Multi-Layer Perceptron (MLP) trained on user skills, governorate, and portfolio tags to predict startup-talent compatibility scores and rank relevant posts.",
+        whereAr: "موجود في: أسبوع 1 (W1-T4-B) • أسبوع 2 (W2-T4-B) • أسبوع 3 (W3-T4-A, W3-T4-B) • أسبوع 5 (W5-T4-A, W5-T4-B)",
+        whereEn: "Located in: Week 1 (W1-T4-B) • Week 2 (W2-T4-B) • Week 3 (W3-T4-A, W3-T4-B) • Week 5 (W5-T4-A, W5-T4-B)"
+      },
+      {
+        id: "CLS",
+        badgeClass: "badge-cls",
+        icon: "CLS",
+        badgeAr: "توجيه اليوزر والمحتوى",
+        badgeEn: "User & Content Routing",
+        titleAr: "2. جزء الـ Classification",
+        titleEn: "2. Classification Module",
+        descAr: "تصنيف اليوزر أول ما يدخل من اختيارات الباريستا (اهتماماته + محافظته) وتصنيف البوستات (مشكلة وحل / فرصة / تجربة) عشان كل واحد يشوف اللي يهمه من غير زحمة.",
+        descEn: "Classifies users upon entry via Barista picks (interests + governorate) and categorizes posts (Problem/Solution, Opportunity, Experience) to personalize the feed.",
+        whereAr: "موجود في: أسبوع 1 (W1-T3-A, W1-T5-A) • أسبوع 2 (W2-T2-A, W2-T3-A) • أسبوع 3 (W3-T2-A)",
+        whereEn: "Located in: Week 1 (W1-T3-A, W1-T5-A) • Week 2 (W2-T2-A, W2-T3-A) • Week 3 (W3-T2-A)"
+      },
+      {
+        id: "IMG",
+        badgeClass: "badge-img",
+        icon: "IMG",
+        badgeAr: "قراءة الصور والتاجات",
+        badgeEn: "Vision & Auto-Tagging",
+        titleAr: "3. جزء الـ Image Processing",
+        titleEn: "3. Image Processing & Tags",
+        descAr: "معالجة أي صورة بتترفع في بوست أو بورتفوليو (ضغط وتظبيط مقاس + قراءتها بـ Vision Model) عشان يطلع لها Tags أوتوماتيك تسهل السيرش.",
+        descEn: "Preprocesses uploaded post & portfolio images (resizing/compression + Vision Model analysis) to auto-generate searchable hashtags.",
+        whereAr: "موجود في: أسبوع 1 (W1-T4-A) • أسبوع 2 (W2-T3-B, W2-T4-A) • أسبوع 3 (W3-T2-A, W3-T2-B) • أسبوع 4 (W4-T4-A)",
+        whereEn: "Located in: Week 1 (W1-T4-A) • Week 2 (W2-T3-B, W2-T4-A) • Week 3 (W3-T2-A, W3-T2-B) • Week 4 (W4-T4-A)"
+      },
+      {
+        id: "JS",
+        badgeClass: "badge-js",
+        icon: "JS",
+        badgeAr: "الفرونت إند التفاعلي",
+        badgeEn: "Interactive Web UI",
+        titleAr: "4. جزء الجافا سكريبت (Frontend JS)",
+        titleEn: "4. Frontend JavaScript / React",
+        descAr: "بناء صفحات الموقع التفاعلية بـ JavaScript / React / Next.js (شاشة الباريستا، الـ Feed، البروفايل المرن، ركن المواهب، والشات) وربطها بالباك إند.",
+        descEn: "Builds all interactive web pages using JavaScript / React / Next.js (Barista modal, Social Feed, Unified Profile, Talent Wall, and Live Chat).",
+        whereAr: "موجود في: كل تراك 2 من أسبوع 1 لأسبوع 5 (W1-T2-A/B حتى W5-T2-A/B)",
+        whereEn: "Located in: All Track 2 tasks from Week 1 to Week 5 (W1-T2-A/B through W5-T2-A/B)"
+      }
+    ];
+
+    const tracksMeta = [
+      { id: "T1", icon: "01", paired: true, ar: "تراك 1: التصميم والهوية (UI/UX)", en: "Track 1: UI/UX & Branding", subAr: "2 مصممين • ألوان الكافيه، الباريستا، والشاشات", subEn: "2 Designers • Café theme, Barista & screens" },
+      { id: "T2", icon: "02", paired: true, ar: "تراك 2: الفرونت إند (Frontend JS)", en: "Track 2: Frontend JS / React", subAr: "2 مطورين • صفحات الويب والتفاعل والربط", subEn: "2 Devs • Web pages, interactivity & API wiring" },
+      { id: "T3", icon: "03", paired: true, ar: "تراك 3: الباك إند والداتابيز (Backend)", en: "Track 3: Backend & Database", subAr: "2 مطورين • الجداول، الـ APIs، والشات", subEn: "2 Devs • Tables, APIs & real-time chat" },
+      { id: "T4", icon: "04", paired: true, ar: "تراك 4: الـ AI والنيورال نتورك", en: "Track 4: AI, Neural Net & Vision", subAr: "2 مهندسين • النيورال نتورك، الصور، والباريستا", subEn: "2 Engineers • Neural Net, Vision tags & Barista" },
+      { id: "T5", icon: "05", paired: false, ar: "تراك 5: المنتج والبيزنس (Management)", en: "Track 5: Product & Business", subAr: "1 قائد • التاجات، الداتا، ورؤية 2030", subEn: "1 Lead • Taxonomy, seed data & Vision 2030" }
+    ];
+
+    const weeksMeta = [
+      { week: 1, ar: "الأسبوع 1: التأسيس وتجهيز الداتا والهيكل", en: "Week 1: Foundation, Data Setup & Architecture", goalAr: "الهدف: نثبت الألوان، جداول الداتابيز، وهيكلة النيورال نتورك والصور", goalEn: "Goal: Lock UI theme, DB tables, Neural Net architecture & image pipeline" },
+      { week: 2, ar: "الأسبوع 2: بناء الأساسيات وتدريب النيورال نتورك", en: "Week 2: Core Screens, Auth & Neural Net Training", goalAr: "الهدف: شاشة الباريستا، تسجيل الدخول، وتدريب موديل النيورال نتورك", goalEn: "Goal: Barista modal, OAuth login & training the Neural Network" },
+      { week: 3, ar: "الأسبوع 3: الـ Feed الذكي، البروفايل المرن، والتاجات", en: "Week 3: Smart Feed, Unified Profile & Auto-Tags", goalAr: "الهدف: نشر البوستات، قراءة الصور بالـ AI، وتشغيل ترشيحات النيورال نتورك", goalEn: "Goal: Post creation, Vision image tags & Neural Net recommendations" },
+      { week: 4, ar: "الأسبوع 4: ركن المواهب، جسر المستثمرين، والشات", en: "Week 4: Talent Wall, Investors Bridge & Live Chat", goalAr: "الهدف: ربط الـ 3 أقسام ببعض وتشغيل الشات المباشر والباريستا الجانبي", goalEn: "Goal: Connect all 3 sections + live chat & Barista helper" },
+      { week: 5, ar: "الأسبوع 5: التقفيل، قياس دقة النيورال نتورك، والإطلاق", en: "Week 5: QA, Neural Net Evaluation & Launch", goalAr: "الهدف: اختبار كل حاجة، توثيق نتائج النيورال نتورك لمشروع المادة، ورفع الموقع", goalEn: "Goal: Full QA, document Neural Net metrics for course defense & deploy" }
+    ];
+
+    const tasksData = [
+      // ==================== WEEK 1 ====================
+      {
+        id: "W1-T1-A", week: 1, track: "T1", assignee: "A", comp: "UI",
+        deadlineAr: "الأسبوع 1 - يوم 3", deadlineEn: "Week 1 - Day 3",
+        titleAr: "تحديد ألوان الكافيه ورسم شخصية الباريستا باللوجو",
+        titleEn: "Create Café Color Palette & Barista Mascot with Logo",
+        whyAr: "عشان الموقع يبان دافي ومختلف عن LinkedIn من أول ثانية، وشخصية الباريستا تدي روح للمكان.",
+        whyEn: "Gives the site a warm, welcoming café identity distinct from LinkedIn right from the first screen.",
+        reqAr: "اختيار درجات ألوان القهوة والكريمي، واختيار الخطوط، ورسم شخصية الباريستا بمريلة عليها اللوجو بـ 3 تعبيرات.",
+        reqEn: "Pick coffee/cream color tokens, select fonts, and illustrate the Barista mascot wearing a branded apron in 3 poses.",
+        stepsAr: [
+          "اختار 4 ألوان أساسية (بني غامق للنصوص، كراميل للأزرار، كريمي للخلفية، وأبيض للكروت).",
+          "اختار خط Cairo للعربي و Plus Jakarta Sans للإنجليزي.",
+          "ارسم شخصية الباريستا وهو لابس مريلة عليها اللوجو (بيسلم، ماسك المنيو، وبيفكر).",
+          "صدر الصور بصيغة SVG شفافة عشان تفتح بسرعة على الويب."
+        ],
+        stepsEn: [
+          "Pick 4 core colors (dark espresso text, caramel buttons, cream background, white cards).",
+          "Select Cairo font for Arabic and Plus Jakarta Sans for English.",
+          "Illustrate the Barista wearing an apron with the brand logo (waving, holding menu, thinking).",
+          "Export assets as crisp transparent SVGs for fast web loading."
+        ],
+        outputsAr: [
+          "ملف ألوان وخطوط جاهز (Brand Style Guide).",
+          "لوجو بسيط للمشروع.",
+          "3 رسومات SVG لشخصية الباريستا بتعبيرات مختلفة."
+        ],
+        outputsEn: [
+          "Color & font tokens sheet (Brand Style Guide).",
+          "Clean project logo.",
+          "3 transparent SVG illustrations of the Barista mascot."
+        ],
+        prepAr: "ابعت أكواد الألوان والخطوط لتراك الفرونت إند (T2) عشان يبدأوا يظبطوا الاستايل.",
+        prepEn: "Share HEX codes and font names with Frontend (T2) to set up CSS themes.",
+        resAr: "موقع Realtime Colors لاختيار الألوان • Google Fonts • Figma Basics",
+        resEn: "Realtime Colors Tool • Google Fonts • Figma Basics"
+      },
+      {
+        id: "W1-T1-B", week: 1, track: "T1", assignee: "B", comp: "UI",
+        deadlineAr: "الأسبوع 1 - يوم 5", deadlineEn: "Week 1 - Day 5",
+        titleAr: "رسم كروكي الشاشات (Wireframes) وخريطة حركة اليوزر",
+        titleEn: "Draw Screen Wireframes & User Journey Flow",
+        whyAr: "عشان التيم كله يتفق على شكل الصفحات وترتيب الزراير قبل ما نكتب سطر كود واحد.",
+        whyEn: "Aligns the whole team on page layouts and navigation before writing any code.",
+        reqAr: "رسم تخطيط مبدئي (أبيض وأسود) لشاشة ترحيب الباريستا، صفحة الـ Feed، البروفايل، ركن المواهب، وجسر المستثمرين.",
+        reqEn: "Sketch low-fidelity wireframes for the Barista welcome modal, Main Feed, Profile, Talent Wall, and Investors Bridge.",
+        stepsAr: [
+          "ارسم مسار اليوزر من أول ما يفتح اللينك لحد ما يختار اهتماماته ويدخل الـ Feed.",
+          "ارسم تقسيمة صفحة الـ Feed على اللابتوب (قائمة يمين، بوستات في النص، شريط الأونلاين وفلاتر المحافظات شمال).",
+          "ارسم شكل الموبايل لنفس الصفحات عشان تبقى متجاوبة.",
+          "راجع الكروكي مع قائد التراك (T5) واتأكد إن مفيش حاجة ناقصة."
+        ],
+        stepsEn: [
+          "Map user flow from opening the link to picking interests and entering the Feed.",
+          "Sketch the 3-column desktop Feed layout (Nav, Central Feed, Online Check-in & Governorate filters).",
+          "Sketch responsive mobile views for the same screens.",
+          "Review wireframes with Track 5 Lead to confirm all features are covered."
+        ],
+        outputsAr: [
+          "خريطة حركة اليوزر (User Flow Diagram).",
+          "5 شاشات Wireframes للكمبيوتر والموبايل على Figma."
+        ],
+        outputsEn: [
+          "Complete User Flow diagram.",
+          "5 desktop & mobile wireframe screens in Figma."
+        ],
+        prepAr: "جهز نفسك لتلوين الشاشات دي وتحويلها لتصميم نهائي في الأسبوع التاني.",
+        prepEn: "Prepare to convert wireframes into high-fidelity colored UI in Week 2.",
+        resAr: "Figma Wireframing Kits • أساسيات تجربة المستخدم (UX Flow)",
+        resEn: "Figma Wireframing Kits • UX User Flow Basics"
+      },
+      {
+        id: "W1-T2-A", week: 1, track: "T2", assignee: "A", comp: "JS",
+        deadlineAr: "الأسبوع 1 - يوم 3", deadlineEn: "Week 1 - Day 3",
+        titleAr: "تجهيز مشروع الفرونت إند (Next.js / React) وإعداد الألوان",
+        titleEn: "Set Up Frontend Project (Next.js / React) & Café Theme",
+        whyAr: "دي الأرضية اللي هنبني عليها كل صفحات الموقع بالجافا سكريبت والـ React.",
+        whyEn: "Establishes the JavaScript/React codebase foundation for all web pages.",
+        reqAr: "إنشاء مشروع Next.js بـ JavaScript/TypeScript و Tailwind CSS ورفعه على GitHub مع ضبط ألوان الكافيه.",
+        reqEn: "Initialize a Next.js + Tailwind CSS repo on GitHub configured with RTL/LTR support and café theme colors.",
+        stepsAr: [
+          "اعمل مشروع Next.js جديد وارفعه على GitHub عشان التيم يشتغل عليه.",
+          "حط أكواد ألوان الكافيه والخطوط جوه ملف إعدادات Tailwind.",
+          "اعمل الهيكل الثابت للموقع (الهيدر اللي فوق والقائمة الجانبية).",
+          "اعمل ملف `.env.local` عشان نحط فيه روابط الباك إند والـ AI."
+        ],
+        stepsEn: [
+          "Initialize a new Next.js project and push it to a shared GitHub repository.",
+          "Configure café color tokens and fonts inside Tailwind CSS config.",
+          "Build the persistent App Shell (top navbar and responsive sidebar).",
+          "Create `.env.local` template for backend and AI endpoints."
+        ],
+        outputsAr: [
+          "مشروع Next.js شغال ومرفوع على GitHub.",
+          "ملف ألوان وخطوط متظبط بألوان الكافيه.",
+          "هيكل عام (Layout) متجاوب للموبايل والكمبيوتر."
+        ],
+        outputsEn: [
+          "Working Next.js repository on GitHub.",
+          "Configured Tailwind café theme tokens.",
+          "Responsive App Shell layout for desktop and mobile."
+        ],
+        prepAr: "استلم المكونات الجاهزة من زميلك (T2-B) عشان تركبوا فيها شاشة الباريستا.",
+        prepEn: "Sync with T2-B to integrate shared UI components into the App Shell.",
+        resAr: "Next.js Official Docs • Tailwind CSS Setup Guide",
+        resEn: "Next.js Official Docs • Tailwind CSS Setup Guide"
+      },
+      {
+        id: "W1-T2-B", week: 1, track: "T2", assignee: "B", comp: "JS",
+        deadlineAr: "الأسبوع 1 - يوم 5", deadlineEn: "Week 1 - Day 5",
+        titleAr: "بناء مكونات الجافا سكريبت الأساسية (Cards, Buttons, Modals)",
+        titleEn: "Build Reusable JS Components (Cards, Tag Pills, Modals)",
+        whyAr: "عشان نكتب الكود مرة واحدة ونستخدمه في كل الصفحات بدل ما نكرر شغلنا.",
+        whyEn: "Prevents duplicate code by creating reusable building blocks used across every page.",
+        reqAr: "برمجة المكونات المتكررة في الموقع بـ React/JS (كارت البوست، زرار التاج، صورة اليوزر بحالته، ونافذة منبثقة Modal).",
+        reqEn: "Develop reusable React components: TagPill, AvatarWithStatus, Modal dialog, and FilterTabs.",
+        stepsAr: [
+          "اعمل مكون `TagPill` لعرض التاجات والاهتمامات بشكل شيك وقابل للضغط.",
+          "اعمل مكون `AvatarWithStatus` بيعرض صورة اليوزر وتحتها حالته (مثلاً: بشرب قهوة وبراجع Pitch Deck).",
+          "اعمل مكون `Modal` بيفتح ويقفل بسلاسة لشاشة الباريستا وإضافة البوستات.",
+          "اعمل `React Context` يحفظ اختيارات اليوزر (محافظته واهتماماته) وهو بيتصفح."
+        ],
+        stepsEn: [
+          "Build `TagPill` component for clickable interest and image hashtags.",
+          "Build `AvatarWithStatus` showing user avatar and quick coffee status.",
+          "Build accessible `Modal` wrapper for Barista welcome and post composer.",
+          "Set up React Context to store user preferences (governorate & interests)."
+        ],
+        outputsAr: [
+          "مجلد `/components/ui` فيه 4 مكونات React جاهزة ومختبرة.",
+          "نظام حفظ حالة اليوزر (User Preferences Context)."
+        ],
+        outputsEn: [
+          "`/components/ui` folder with 4 tested React components.",
+          "Client-side User Preferences Context."
+        ],
+        prepAr: "استعد لتركيب شاشة الباريستا وصفحة تسجيل الدخول في الأسبوع التاني.",
+        prepEn: "Prepare to build the Barista onboarding modal and login UI in Week 2.",
+        resAr: "React Components & Props • React Context API",
+        resEn: "React Components & Props • React Context API"
+      },
+      {
+        id: "W1-T3-A", week: 1, track: "T3", assignee: "A", comp: "CLS",
+        deadlineAr: "الأسبوع 1 - يوم 4", deadlineEn: "Week 1 - Day 4",
+        titleAr: "بناء جداول الداتابيز (Database Schema) وتخزين التصنيفات",
+        titleEn: "Build PostgreSQL Database Schema & Classification Fields",
+        whyAr: "الداتابيز هي مخزن المشروع؛ لازم تتصمم صح عشان تشيل البروفايل المرن وتصنيفات اليوزرز والبوستات.",
+        whyEn: "Stores unified user profiles, post categories, AI image tags, and Egyptian governorates cleanly.",
+        reqAr: "إنشاء الجداول على Supabase بحيث اليوزر الواحد يقدر يبقى مؤسس ستارت أب وعنده بورتفوليو شغل في نفس الوقت.",
+        reqEn: "Create relational tables on Supabase supporting unified profiles (founder + portfolio), classified posts, and tags.",
+        stepsAr: [
+          "افتح مشروع على Supabase واعمل جدول `profiles` (الاسم، المحافظة، الاهتمامات، بيانات الستارت أب، البورتفوليو، وزرار `is_open_to_work`).",
+          "اعمل جدول `posts` شامل نوع البوست (`category`: مشكلة وحل، فرصة، تجربة) ومصفوفة التاجات `ai_tags`.",
+          "اعمل جدول `ecosystem_directory` للمستثمرين والـ Accelerators.",
+          "اعمل جدولي `conversations` و `messages` للشات المباشر."
+        ],
+        stepsEn: [
+          "Initialize Supabase project and create `profiles` table (name, governorate, interests, startup JSON, portfolio JSON, `is_open_to_work`).",
+          "Create `posts` table with `category` classification enum and `ai_tags` array.",
+          "Create `ecosystem_directory` table for VCs and Accelerators.",
+          "Create `conversations` and `messages` tables for direct chat."
+        ],
+        outputsAr: [
+          "داتابيز شغالة على Supabase بكل الجداول المطلوبة.",
+          "ملف `schema.sql` موثق فيه أسماء الجداول والأعمدة."
+        ],
+        outputsEn: [
+          "Live PostgreSQL database on Supabase with all core tables.",
+          "Documented `schema.sql` file."
+        ],
+        prepAr: "ابعت أسماء الجداول لتراك الـ AI (T4) والفرونت إند (T2).",
+        prepEn: "Share table & column names with AI (T4) and Frontend (T2) tracks.",
+        resAr: "Supabase Database Quickstart • PostgreSQL Tables & Arrays",
+        resEn: "Supabase Database Quickstart • PostgreSQL Tables & Arrays"
+      },
+      {
+        id: "W1-T3-B", week: 1, track: "T3", assignee: "B", comp: "BE",
+        deadlineAr: "الأسبوع 1 - يوم 5", deadlineEn: "Week 1 - Day 5",
+        titleAr: "تفعيل تسجيل الدخول الجاهز (Managed Auth) ومخزن الصور (Storage)",
+        titleEn: "Configure Managed OAuth Login & Cloud Image Storage",
+        whyAr: "بيوفر علينا وقت كبير في البرمجة وبيأمن دخول المستخدمين بجوجل أو الإيميل جاهز من غير تعقيد.",
+        whyEn: "Provides out-of-the-box Google/Email authentication and cloud image buckets without manual security overhead.",
+        reqAr: "تفعيل Google Login و Email Login على Supabase، وعمل Buckets لرفع صور البوستات والبورتفوليو.",
+        reqEn: "Enable Google & Email login in Supabase Auth, create auto-profile trigger, and set up image storage buckets.",
+        stepsAr: [
+          "فعل Email و Google OAuth من إعدادات Supabase Auth.",
+          "اكتب Trigger بسيط في الداتابيز يعمل بروفايل تلقائي أول ما أي حد يسجل حساب جديد.",
+          "اعمل 3 مخازن صور (`avatars`, `post-images`, `portfolio-assets`).",
+          "اكتب ملاحظة في ملف المشروع إننا معتمدين على حماية Supabase الجاهزة وهنجيب متخصص Security في المرحلة الجاية."
+        ],
+        stepsEn: [
+          "Enable Email/Password and Google OAuth in Supabase Auth settings.",
+          "Add a Postgres trigger to auto-create a `profiles` row on new user signup.",
+          "Create 3 public-read Storage buckets (`avatars`, `post-images`, `portfolio-assets`).",
+          "Document the Managed Auth setup and Phase 2 Security Specialist plan in the README."
+        ],
+        outputsAr: [
+          "تسجيل دخول شغال بـ Google والإيميل.",
+          "3 مخازن صور (Storage Buckets) جاهزة للاستقبال.",
+          "توثيق خطة الـ Security للمرحلة الثانية."
+        ],
+        outputsEn: [
+          "Working Google & Email authentication.",
+          "3 configured Cloud Storage buckets.",
+          "Phase 2 Security Specialist handover note."
+        ],
+        prepAr: "جهز مفاتيح الربط (`SUPABASE_URL` و `ANON_KEY`) لفريق الفرونت إند.",
+        prepEn: "Provide `SUPABASE_URL` and `ANON_KEY` to Frontend developers.",
+        resAr: "Supabase Auth Docs • Supabase Storage Buckets",
+        resEn: "Supabase Auth Docs • Supabase Storage Buckets"
+      },
+      {
+        id: "W1-T4-A", week: 1, track: "T4", assignee: "A", comp: "IMG",
+        deadlineAr: "الأسبوع 1 - يوم 4", deadlineEn: "Week 1 - Day 4",
+        titleAr: "تجهيز كود قراءة الصور (Image Processing) واستخراج التاجات",
+        titleEn: "Prototype Image Preprocessing & Auto-Tag Extraction",
+        whyAr: "عشان أي صورة تترفع (سكرين شوت موقع، بيزنس موديل، تصميم) تتقري أوتوماتيك ويتحطلها Tags تسهل السيرش.",
+        whyEn: "Automatically reads uploaded startup/portfolio images and generates searchable tags so visuals never get lost.",
+        reqAr: "كتابة سكربت بيعالج الصورة (يظبط حجمها وصيغتها) ويبعتها لـ Vision Model يرجع 3 لـ 5 تاجات بصيغة JSON.",
+        reqEn: "Build a script that resizes/encodes images and calls a Vision API to return 3–5 structured JSON tags.",
+        stepsAr: [
+          "جهز خطوة معالجة الصورة (تحويلها لـ Base64 وضغط أبعادها عشان تتبعت بسرعة).",
+          "اربط كود بايثون أو JS بموديل Vision خفيف (زي Gemini Flash-Lite).",
+          "خلي الموديل يختار تاجات من القائمة الثابتة (زي `#UI_UX`, `#Pitch_Deck`, `#Code`) ويرجع النتيجة JSON.",
+          "جرب الكود على 10 صور مختلفة وتأكد إنه بيرد في أقل من ثانيتين."
+        ],
+        stepsEn: [
+          "Implement image preprocessing (resize & Base64 encoding for fast API transfer).",
+          "Connect a lightweight Vision API (Gemini Flash-Lite) in Python/TypeScript.",
+          "Constrain output to JSON containing 3 fixed taxonomy tags + 2 descriptive tags.",
+          "Test on 10 sample startup/design images verifying <2s response time."
+        ],
+        outputsAr: [
+          "سكربت معالجة صور واستخراج تاجات شغال ومجرب.",
+          "نتائج اختبار على 10 صور متنوعة بصيغة JSON."
+        ],
+        outputsEn: [
+          "Working image preprocessing & Vision tagging prototype script.",
+          "JSON benchmark outputs across 10 sample images."
+        ],
+        prepAr: "استلم قائمة التاجات النهائية من تراك البيزنس (T5) عشان تثبتها في الكود.",
+        prepEn: "Receive final fixed tag list from Track 5 Lead to lock the categories.",
+        resAr: "Image Resizing & Base64 Encoding • Vision API Structured JSON Output",
+        resEn: "Image Resizing & Base64 Encoding • Vision API Structured JSON Output"
+      },
+      {
+        id: "W1-T4-B", week: 1, track: "T4", assignee: "B", comp: "NN",
+        deadlineAr: "الأسبوع 1 - يوم 5", deadlineEn: "Week 1 - Day 5",
+        titleAr: "تصميم هيكل الـ Neural Network وتجهيز الداتا (مشروع المادة)",
+        titleEn: "Design Neural Network Architecture & Feature Encoding (Course Project)",
+        whyAr: "ده قلب مشروع المادة: شبكة عصبية (Neural Network) بتتعلم تربط الستارت أبس بالمواهب وتقترح المحتوى المناسب.",
+        whyEn: "Core course project component: a Neural Network trained to predict compatibility scores between startups, talents, and posts.",
+        reqAr: "تحديد مدخلات ومخرجات الشبكة العصبية (MLP) وبناء داتا تدريب منظمة (Synthetic Dataset) بتمثل 500 يوزر وستارت أب في مصر.",
+        reqEn: "Define the Multi-Layer Perceptron (MLP) input features, hidden layers, and output score, and generate a 500-row training dataset.",
+        stepsAr: [
+          "حدد المدخلات (Features): التخصص (One-Hot Encoding)، المحافظة، عدد المهارات المشتركة، وتطابق التاجات.",
+          "صمم معمارية الشبكة بـ PyTorch أو TensorFlow: طبقة إدخال -> طبقتين مخفيتين (Hidden Layers بـ ReLU) -> طبقة إخراج (Sigmoid بتطلع نسبة توافق من 0 لـ 1).",
+          "اكتب سكربت بايثون يولد 500 حالة تدريب واقعية (مؤسسين ومواهب من محافظات مصر).",
+          "احفظ الداتا في ملف `training_data.csv` عشان تبدأ تدريب الموديل في الأسبوع التاني."
+        ],
+        stepsEn: [
+          "Define input features: Specialty encoding, Governorate match, skill overlap ratio, and tag similarity.",
+          "Design MLP architecture in PyTorch/Keras: Input Layer -> 2 Dense Hidden Layers (ReLU) -> Output Layer (Sigmoid 0–1 score).",
+          "Write a Python script generating 500 realistic Egyptian startup-talent interaction pairs.",
+          "Export `training_data.csv` ready for model training in Week 2."
+        ],
+        outputsAr: [
+          "رسمة وتوصيف معمارية الـ Neural Network (للتقرير ومناقشة المادة).",
+          "كود بناء الشبكة بـ PyTorch / Keras.",
+          "ملف داتا التدريب `training_data.csv` جاهز."
+        ],
+        outputsEn: [
+          "Neural Network architecture diagram & layer specs (for course report).",
+          "PyTorch / Keras model definition script.",
+          "Clean `training_data.csv` dataset."
+        ],
+        prepAr: "جهز بيئة بايثون (Google Colab أو محلي) لتدريب الموديل في الأسبوع التاني.",
+        prepEn: "Prepare Python/Colab environment to train and validate the model in Week 2.",
+        resAr: "PyTorch / Keras MLP Tutorial • Feature Engineering & One-Hot Encoding",
+        resEn: "PyTorch / Keras MLP Tutorial • Feature Engineering & One-Hot Encoding"
+      },
+      {
+        id: "W1-T5-A", week: 1, track: "T5", assignee: "Lead", comp: "CLS",
+        deadlineAr: "الأسبوع 1 - يوم 3", deadlineEn: "Week 1 - Day 3",
+        titleAr: "تحديد قوائم التصنيف الثابتة (التاجات، التخصصات، والمحافظات)",
+        titleEn: "Define Fixed Classification Lists (Tags, Specialties & Governorates)",
+        whyAr: "عشان السيستم والنيورال نتورك والـ Image Processing يشتغلوا على مصطلحات موحدة وميحصلش لخبطة.",
+        whyEn: "Ensures the UI, Neural Network, and Image Tagger all share standardized categories.",
+        reqAr: "تجهيز ملف JSON موحد فيه 15 تاج للصور، 12 تخصص، الـ 27 محافظة مصرية، و 6 حالات قهوة سريعة.",
+        reqEn: "Compile a single JSON file containing 15 image tags, 12 specialties, all 27 Egyptian governorates, and 6 coffee statuses.",
+        stepsAr: [
+          "اكتب 15 تاج للصور (زي `#UI_UX`, `#Pitch_Deck`, `#MVP`, `#Marketing`, `#FinTech`).",
+          "اكتب 12 تخصص أساسي يختار منهم اليوزر وقت الدخول.",
+          "رتب الـ 27 محافظة مصرية بالأقاليم (القاهرة، الدلتا، الصعيد، إسكندرية، القناة).",
+          "ابعت الملف لكل التراكات عشان يعتمدوه."
+        ],
+        stepsEn: [
+          "List 15 standardized image hashtags (e.g., `#UI_UX`, `#Pitch_Deck`, `#MVP`, `#Marketing`, `#FinTech`).",
+          "List 12 core specialties for the onboarding selector.",
+          "Group all 27 Egyptian governorates by region.",
+          "Distribute `constants.json` across all tracks."
+        ],
+        outputsAr: [
+          "ملف `constants.json` فيه كل القوائم المرجعية للمشروع."
+        ],
+        outputsEn: [
+          "`constants.json` containing all standardized project taxonomies."
+        ],
+        prepAr: "ابدأ اكتب كلام الترحيب بتاع بوت الباريستا.",
+        prepEn: "Draft the AI Barista welcome script next.",
+        resAr: "تنظيم التصنيفات (Taxonomy Design) • قائمة محافظات مصر",
+        resEn: "Taxonomy Design Basics • Egyptian Governorates List"
+      },
+      {
+        id: "W1-T5-B", week: 1, track: "T5", assignee: "Lead", comp: "CLS",
+        deadlineAr: "الأسبوع 1 - يوم 5", deadlineEn: "Week 1 - Day 5",
+        titleAr: "كتابة كلام بوت الباريستا ومنيو المكان (UX Copy)",
+        titleEn: "Write AI Barista Welcome Script & Café Menu Copy",
+        whyAr: "عشان نوصل لليوزر من أول لحظة إنه داخل مكان مفتوح وحر يختار يستفيد منه إزاي من غير تحقيق.",
+        whyEn: "Communicates the open-café philosophy immediately so visitors feel free to explore without rigid barriers.",
+        reqAr: "كتابة رسالة الترحيب بالعامية المصرية والإنجليزي، ووصف كروت المنيو الـ 3 (الـ Feed، المواهب، المستثمرين).",
+        reqEn: "Write friendly Egyptian Arabic & English copy for the Barista welcome screen and 3 Café Menu cards.",
+        stepsAr: [
+          "اكتب رسالة ترحيب الباريستا (تشبيه دخول الكافيه وإن محدش بيسألك على الباب هتذاكر ولا تقابل صحابك).",
+          "اكتب وصف سطرين لكل قسم من الـ 3 أقسام في المنيو.",
+          "اكتب رسائل تشجيعية لما صفحة محافظة تكون لسه فاضية.",
+          "راجع طول الكلام مع مصمم الـ UI (T1)."
+        ],
+        stepsEn: [
+          "Write the Barista's welcoming analogy (entering a café with zero interrogation at the door).",
+          "Write 2-line descriptions for the 3 Menu cards (Feed, Talents, Investors).",
+          "Write encouraging empty-state messages for governorates with few posts yet.",
+          "Verify text fit with UI Designer (T1)."
+        ],
+        outputsAr: [
+          "ملف نصوص شاشة الباريستا ومنيو المكان بالعربي والإنجليزي."
+        ],
+        outputsEn: [
+          "Bilingual UX copy document for Barista onboarding and menu cards."
+        ],
+        prepAr: "ابدأ جمع بيانات المستثمرين وحاضنات الأعمال في مصر للأسبوع التاني.",
+        prepEn: "Start compiling real Egyptian VC & Accelerator data for Week 2.",
+        resAr: "كتابة نصوص الواجهات (UX Microcopy)",
+        resEn: "UX Microcopy Best Practices"
+      },
+
+      // ==================== WEEK 2 ====================
+      {
+        id: "W2-T1-A", week: 2, track: "T1", assignee: "A", comp: "UI",
+        deadlineAr: "الأسبوع 2 - يوم 3", deadlineEn: "Week 2 - Day 3",
+        titleAr: "تصميم شاشة ترحيب الباريستا ومنيو المكان بالألوان",
+        titleEn: "Design High-Fidelity Barista Welcome & Menu UI",
+        whyAr: "دي أول شاشة بتقابل الزائر، ولازم تبقى مبهجة وسريعة وتخلص في 10 ثواني.",
+        whyEn: "First impression for every visitor; needs to be inviting and completable in 10 seconds.",
+        reqAr: "تصميم نافذة الباريستا النهائية على Figma بكروت المنيو الـ 3 واختيار الاهتمامات وزرار التخطي.",
+        reqEn: "Design final Figma UI for the Barista modal, 3 Café Menu cards, interest pills, and skip option.",
+        stepsAr: [
+          "حط شخصية الباريستا المرسومة في كارت ترحيب بلون الكريمي والكراميل.",
+          "صمم 3 كروت جنب بعض لمنيو المكان بأيقونات واضحة.",
+          "صمم أزرار اختيار 3 اهتمامات + قائمة المحافظات + زرار 'يلا ندخل' وزرار 'تخطي'.",
+          "صمم أيقونة الباريستا الصغيرة اللي بتفضل عايمة في جنب الشاشة."
+        ],
+        stepsEn: [
+          "Place the Barista illustration inside a warm cream/caramel welcome modal.",
+          "Design 3 horizontal Café Menu cards with clear icons.",
+          "Design the 3-interest selector pills, governorate dropdown, 'Enter Café', and 'Skip' buttons.",
+          "Design the floating corner Barista helper icon."
+        ],
+        outputsAr: [
+          "تصميم شاشة الباريستا النهائي على Figma (للكمبيوتر والموبايل)."
+        ],
+        outputsEn: [
+          "High-Fidelity Figma screens for Barista onboarding (Desktop & Mobile)."
+        ],
+        prepAr: "سلم التصميم لمطور الفرونت إند (T2-A) فوراً.",
+        prepEn: "Hand off Figma screens to Frontend Dev (T2-A).",
+        resAr: "Figma Auto-Layout • تصميم شاشات الترحيب (Onboarding UI)",
+        resEn: "Figma Auto-Layout • Onboarding UI Patterns"
+      },
+      {
+        id: "W2-T1-B", week: 2, track: "T1", assignee: "B", comp: "UI",
+        deadlineAr: "الأسبوع 2 - يوم 5", deadlineEn: "Week 2 - Day 5",
+        titleAr: "تصميم شاشة الـ Feed الرئيسي وشريط التواجد السريع",
+        titleEn: "Design High-Fidelity Social Feed & Check-in Bar UI",
+        whyAr: "عشان الـ Feed يبقى مألوف وسهل في الاستخدام بس بهوية الكافيه والتاجات الذكية.",
+        whyEn: "Delivers a familiar, effortless Social Feed infused with warm café aesthetics and AI image tags.",
+        reqAr: "تصميم صفحة الـ Feed النهائية شاملة شريط الأونلاين، تابات الفلترة، كارت البوست بالتاجات، وصندوق كتابة بوست.",
+        reqEn: "Design final Social Feed UI including Check-in Bar, filter tabs, post card with AI tags, and post composer.",
+        stepsAr: [
+          "صمم شريط التواجد السريع فوق (صور الأونلاين وتحتها حالتهم).",
+          "صمم تابات الفلترة (لك، مشكلة وحل، محافظتك، تجارب وفرص).",
+          "صمم كارت البوست بحيث الصورة يظهر تحتها تاجات الـ AI بشكل واضح.",
+          "صمم نافذة كتابة بوست جديد مع مكان ظهور التاجات المقترحة قبل النشر."
+        ],
+        stepsEn: [
+          "Design top Check-in Bar showing online avatars and quick statuses.",
+          "Design horizontal filter tabs (For You, Problem & Solution, My Governorate, Opportunities).",
+          "Design Post Card displaying uploaded images with clickable AI tag pills below.",
+          "Design Post Composer modal with live AI tag preview chips."
+        ],
+        outputsAr: [
+          "تصميم شاشة الـ Feed وصندوق النشر النهائي على Figma."
+        ],
+        outputsEn: [
+          "High-Fidelity Figma screens for Main Feed & Post Composer."
+        ],
+        prepAr: "استعد لتصميم البروفايل المرن وركن المواهب في الأسبوع التالت.",
+        prepEn: "Prepare to design Unified Profile and Talent Wall in Week 3.",
+        resAr: "تصميم كروت السوشيال ميديا (Card UI) • التباين البصري",
+        resEn: "Social Feed Card UI • Visual Hierarchy"
+      },
+      {
+        id: "W2-T2-A", week: 2, track: "T2", assignee: "A", comp: "JS",
+        deadlineAr: "الأسبوع 2 - يوم 4", deadlineEn: "Week 2 - Day 4",
+        titleAr: "برمجة شاشة ترحيب الباريستا وتصنيف اهتمامات الزائر بالجافا سكريبت",
+        titleEn: "Code Interactive Barista Modal & Visitor Classification in JS",
+        whyAr: "بتنفذ جزء الـ Classification في الواجهة عشان الموقع يعرف اهتمامات اليوزر ومحافظته من أول ثانية.",
+        whyEn: "Implements client-side onboarding classification so the feed adapts to the user's interests and governorate immediately.",
+        reqAr: "تحويل تصميم شاشة الباريستا لكود React/JS يحفظ اختيارات اليوزر (3 اهتمامات + المحافظة) أو يسمح له بالتخطي.",
+        reqEn: "Build `BaristaWelcomeModal` in React/JS saving up to 3 interests + governorate to state/localStorage or skipping.",
+        stepsAr: [
+          "اعمل مكون `BaristaWelcomeModal` واعرض فيه شخصية الباريستا ومنيو المكان.",
+          "برمج اختيار حد أقصى 3 اهتمامات وقائمة المحافظات بالجافا سكريبت.",
+          "احفظ الاختيارات في `localStorage` لو زائر، وابعتها للداتابيز لو مسجل دخول.",
+          "اتأكد إن النافذة بتظهر مرة واحدة بس أول ما يفتح الموقع، وممكن يفتحها تاني من أيقونة الباريستا."
+        ],
+        stepsEn: [
+          "Build `BaristaWelcomeModal` rendering the Barista SVG and 3 Menu cards.",
+          "Implement multi-select logic (max 3 interests) and governorate dropdown in JS.",
+          "Persist choices in `localStorage` for guests and sync to Supabase upon login.",
+          "Show modal once automatically, while keeping it accessible via the corner Barista icon."
+        ],
+        outputsAr: [
+          "شاشة ترحيب الباريستا شغالة بالكامل بـ JS/React.",
+          "تخزين تلقائي لتصنيف اهتمامات ومحافظة اليوزر."
+        ],
+        outputsEn: [
+          "Interactive Barista onboarding modal in React/JS.",
+          "Persisted visitor interest & governorate classification state."
+        ],
+        prepAr: "اربط الاختيارات دي بفلترة الـ Feed في الأسبوع التالت.",
+        prepEn: "Wire saved preferences into Feed filtering in Week 3.",
+        resAr: "React State Management • Browser LocalStorage API",
+        resEn: "React State Management • Browser LocalStorage API"
+      },
+      {
+        id: "W2-T2-B", week: 2, track: "T2", assignee: "B", comp: "JS",
+        deadlineAr: "الأسبوع 2 - يوم 5", deadlineEn: "Week 2 - Day 5",
+        titleAr: "ربط واجهة تسجيل الدخول (Google & Email) بالجافا سكريبت",
+        titleEn: "Integrate Google & Email Login UI with Managed Auth",
+        whyAr: "بيخلي أي زائر يتصفح الموقع بحرية، ولما يحب يكتب بوست أو يبعت رسالة يسجل بضغطة واحدة.",
+        whyEn: "Lets visitors browse freely and sign in with 1 click when ready to post or message.",
+        reqAr: "برمجة نافذة تسجيل الدخول بـ Google والإيميل وربطها بـ Supabase Auth في الفرونت إند.",
+        reqEn: "Build `AuthModal` and `useAuth` hook in React/JS connected to Supabase OAuth & Email login.",
+        stepsAr: [
+          "سطب مكتبة `@supabase/supabase-js` واربطها بمفاتيح المشروع.",
+          "اعمل نافذة `AuthModal` فيها زرار الدخول بـ Google وفورم الإيميل.",
+          "اعمل `useAuth` Hook يعرض صورة اليوزر واسمه في الهيدر لما يسجل دخول.",
+          "اعمل حماية ناعمة: الكل يشوف الـ Feed، ولو ضغط 'نشر' أو 'رسالة' وهو مش مسجل تفتحله نافذة الدخول."
+        ],
+        stepsEn: [
+          "Install `@supabase/supabase-js` and initialize client connection.",
+          "Build `AuthModal` with Google OAuth button and Email form.",
+          "Create `useAuth` hook displaying active user avatar in the navbar.",
+          "Implement Soft Gate: open browsing for all, prompting login only on post/message actions."
+        ],
+        outputsAr: [
+          "شاشة تسجيل دخول شغالة بـ Google والإيميل.",
+          "نظام Soft Gate للتصفح الحر."
+        ],
+        outputsEn: [
+          "Working Google & Email login modal.",
+          "Soft Gate open-browsing flow."
+        ],
+        prepAr: "جهز زرار تعديل الحالة السريعة (Coffee Status) في الهيدر.",
+        prepEn: "Prepare quick Coffee Status selector in the top navbar.",
+        resAr: "Supabase JS Auth Client • React Custom Hooks",
+        resEn: "Supabase JS Auth Client • React Custom Hooks"
+      },
+      {
+        id: "W2-T3-A", week: 2, track: "T3", assignee: "A", comp: "CLS",
+        deadlineAr: "الأسبوع 2 - يوم 4", deadlineEn: "Week 2 - Day 4",
+        titleAr: "بناء APIs البوستات والتصنيفات والتعليقات (Posts API)",
+        titleEn: "Build Classified Posts, Comments & Reactions APIs",
+        whyAr: "دي الـ APIs اللي بتحفظ البوستات بتصنيفها (مشكلة وحل، فرصة، تجربة) وبتجيبها للفرونت إند.",
+        whyEn: "Handles saving and querying classified posts, comments, and reactions for the Social Feed.",
+        reqAr: "برمجة Endpoints إنشاء وجلب البوستات مع الفلترة بالتصنيف والمحافظة والتاجات، وإضافة التعليقات.",
+        reqEn: "Build `GET/POST /api/posts` supporting category/governorate/tag filters, plus comment endpoints.",
+        stepsAr: [
+          "اعمل `GET /api/posts` يفلتر حسب `category`، `governorate`، و `tag`.",
+          "اعمل `POST /api/posts` يحفظ نص البوست، تصنيفه، رابط الصورة، وتاجات الـ AI.",
+          "اعمل Endpoints التعليقات واللايكات.",
+          "جرب الـ APIs على Postman واتأكد إنها سريعة."
+        ],
+        stepsEn: [
+          "Build `GET /api/posts` filtering by `category`, `governorate`, and `tag`.",
+          "Build `POST /api/posts` saving post text, category, image URL, and AI tags.",
+          "Build comment and reaction toggle endpoints.",
+          "Verify payloads and speed via Postman."
+        ],
+        outputsAr: [
+          "APIs شغالة ومختبرة للبوستات والتصنيفات والتعليقات."
+        ],
+        outputsEn: [
+          "Tested REST APIs for classified posts, comments, and reactions."
+        ],
+        prepAr: "اربط حفظ البوست بتاجات الصور اللي جاية من تراك الـ AI.",
+        prepEn: "Connect post creation with AI image tags from Track 4.",
+        resAr: "Next.js API Routes • Supabase Query Filtering",
+        resEn: "Next.js API Routes • Supabase Query Filtering"
+      },
+      {
+        id: "W2-T3-B", week: 2, track: "T3", assignee: "B", comp: "IMG",
+        deadlineAr: "الأسبوع 2 - يوم 5", deadlineEn: "Week 2 - Day 5",
+        titleAr: "بناء API رفع الصور والبروفايل المرن (Upload & Profile API)",
+        titleEn: "Build Image Upload & Unified Profile APIs",
+        whyAr: "عشان الصور تترفع على السيرفر بسرعة ويتبعت رابطها لجزء الـ Image Processing، واليوزر يقدر يعدل بروفايله.",
+        whyEn: "Uploads images to cloud storage for AI Vision tagging and lets users update their flexible profile.",
+        reqAr: "برمجة Endpoint رفع الصور لـ Supabase Storage و Endpoint تحديث البروفايل المرن.",
+        reqEn: "Build `POST /api/upload` for images and `GET/PATCH /api/profile` for unified profile updates.",
+        stepsAr: [
+          "اعمل `POST /api/upload` يستقبل الصورة (بحد أقصى 5MB)، يرفعها على Storage، ويرجع الرابط العام.",
+          "اعمل `GET/PATCH /api/profile` لتحديث بيانات الستارت أب، البورتفوليو، وزرار `is_open_to_work`.",
+          "اعمل تحديث سريع لحالة القهوة (`coffee_status`).",
+          "اختبر رفع صورة حقيقية والتأكد من فتح رابطها."
+        ],
+        stepsEn: [
+          "Build `POST /api/upload` validating image files (<5MB), storing in Supabase, and returning public URL.",
+          "Build `GET/PATCH /api/profile` updating startup card, portfolio items, and `is_open_to_work`.",
+          "Add quick `coffee_status` update endpoint.",
+          "Test real image upload and public URL delivery."
+        ],
+        outputsAr: [
+          "API رفع صور شغال على Cloud Storage.",
+          "API تحديث البروفايل المرن وحالة التواجد."
+        ],
+        outputsEn: [
+          "Working image upload API on Cloud Storage.",
+          "Unified profile & presence status update API."
+        ],
+        prepAr: "سلم روابط الـ APIs لتراك الفرونت إند وتراك الصور.",
+        prepEn: "Share upload & profile API specs with Frontend and AI tracks.",
+        resAr: "Supabase Storage Upload • FormData in API Routes",
+        resEn: "Supabase Storage Upload • FormData in API Routes"
+      },
+      {
+        id: "W2-T4-A", week: 2, track: "T4", assignee: "A", comp: "IMG",
+        deadlineAr: "الأسبوع 2 - يوم 4", deadlineEn: "Week 2 - Day 4",
+        titleAr: "تجهيز API قراءة الصور واستخراج التاجات (`POST /api/ai/tag-image`)",
+        titleEn: "Build Image Processing & Auto-Tagging Endpoint",
+        whyAr: "ده الجزء اللي بيقرأ أي صورة تترفع في الموقع ويحطلها Tags جاهزة أوتوماتيك.",
+        whyEn: "Processes any uploaded post or portfolio image and returns normalized hashtags automatically.",
+        reqAr: "تحويل كود قراءة الصور لـ API شغال يستقبل رابط الصورة ويرجع تاجاتها في ثانية مع حماية ضد التأخير.",
+        reqEn: "Deploy `POST /api/ai/tag-image` taking an image URL and returning JSON hashtags with a 4s timeout fallback.",
+        stepsAr: [
+          "اعمل `POST /api/ai/tag-image` يستقبل رابط الصورة المرفوعة.",
+          "حمل قائمة التاجات الثابتة من `constants.json` عشان الموديل يلتزم بيها.",
+          "حط Timeout 4 ثواني: لو الـ API اتأخر يرجع مصفوفة فاضية من غير ما يعطل نشر البوست.",
+          "اختبر الـ Endpoint على صور واجهات مواقع ومخططات بيزنس."
+        ],
+        stepsEn: [
+          "Create `POST /api/ai/tag-image` accepting the uploaded image URL.",
+          "Load fixed tags from `constants.json` into the Vision model instructions.",
+          "Add a 4-second timeout fallback so slow responses never block posting.",
+          "Test endpoint with UI mockups and business model diagrams."
+        ],
+        outputsAr: [
+          "API `/api/ai/tag-image` شغال ومؤمّن ضد التأخير."
+        ],
+        outputsEn: [
+          "Production-ready `/api/ai/tag-image` endpoint with timeout resilience."
+        ],
+        prepAr: "نسق مع الفرونت إند (T2-A) لعرض التاجات تحت الصورة قبل النشر.",
+        prepEn: "Coordinate with Frontend (T2-A) to render suggested tags under image previews.",
+        resAr: "Vision AI Image Tagging • API Timeout Handling",
+        resEn: "Vision AI Image Tagging • API Timeout Handling"
+      },
+      {
+        id: "W2-T4-B", week: 2, track: "T4", assignee: "B", comp: "NN",
+        deadlineAr: "الأسبوع 2 - يوم 5", deadlineEn: "Week 2 - Day 5",
+        titleAr: "تدريب الـ Neural Network وحفظ الموديل (Model Training - مشروع المادة)",
+        titleEn: "Train & Validate the Neural Network Model (Course Project)",
+        whyAr: "هنا الشبكة العصبية بتتعلم فعلياً من الداتا إزاي تحسب نسبة التوافق بين الستارت أبس والمواهب والبوستات.",
+        whyEn: "Trains the MLP Neural Network on the dataset so it learns accurate startup-talent compatibility patterns.",
+        reqAr: "تدريب موديل الـ Neural Network على `training_data.csv`، قياس الـ Accuracy والـ Loss، وحفظ الموديل المدرب (`model.pt` أو `model.h5`).",
+        reqEn: "Train the MLP on `training_data.csv`, plot Loss/Accuracy curves, and export trained weights (`model.pt` / `model.h5`).",
+        stepsAr: [
+          "قسم الداتا 80% تدريب (Training) و 20% اختبار (Validation).",
+          "درب الشبكة العصبية لـ 50 Epoch باستخدام Adam Optimizer و Binary Cross-Entropy Loss.",
+          "ارسم منحنيات الـ Accuracy والـ Loss (عشان تتحط في تقرير مشروع المادة وتثبت إن مفيش Overfitting).",
+          "احفظ ملف الموديل المدرب وملف الـ Scaler/Encoder عشان نستخدمهم في التوقع (Inference)."
+        ],
+        stepsEn: [
+          "Split dataset 80% Training and 20% Validation.",
+          "Train the MLP for 50 epochs using Adam optimizer and Binary Cross-Entropy loss.",
+          "Plot Training vs. Validation Loss & Accuracy curves (essential for the course project report).",
+          "Save trained model weights and feature encoders for live inference."
+        ],
+        outputsAr: [
+          "ملف الموديل المدرب (`compatibility_nn.pt` أو `.h5`).",
+          "رسومات بيانية للـ Loss والـ Accuracy جاهزة لتقرير مشروع المادة.",
+          "كود اختبار سريع يتوقع نسبة التوافق لأي يوزر وستارت أب جداد."
+        ],
+        outputsEn: [
+          "Trained Neural Network model file (`compatibility_nn.pt` / `.h5`).",
+          "Loss & Accuracy training plots for the course project report.",
+          "Inference test script predicting compatibility scores."
+        ],
+        prepAr: "جهز تغليف الموديل كـ API endpoint في الأسبوع التالت عشان الموقع يستخدمه.",
+        prepEn: "Prepare to wrap the trained model as an API service in Week 3.",
+        resAr: "PyTorch Training Loop • Evaluating Neural Networks (Loss/Accuracy)",
+        resEn: "PyTorch Training Loop • Evaluating Neural Networks (Loss/Accuracy)"
+      },
+      {
+        id: "W2-T5-A", week: 2, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 2 - يوم 4", deadlineEn: "Week 2 - Day 4",
+        titleAr: "تجميع بيانات 20 مستثمر و Accelerator في مصر (Seed Data)",
+        titleEn: "Compile 20 Egyptian Investors & Accelerators (Seed Data)",
+        whyAr: "عشان قسم 'جسر المستثمرين' يفتح من أول يوم وفيه جهات حقيقية تفيد الستارت أبس.",
+        whyEn: "Populates the Growth Bridge with real Egyptian funding programs from day one.",
+        reqAr: "تجميع بيانات 20 جهة استثمارية وحاضنة أعمال في مصر (زي Flat6Labs, Falak, TIEC, Plug & Play) في ملف JSON.",
+        reqEn: "Curate verified details of 20 Egyptian VCs, Angel Networks, and Accelerators into a JSON file.",
+        stepsAr: [
+          "اجمع أسماء 20 جهة داعمة للستارت أبس في مصر.",
+          "اكتب لكل جهة: نوع الدعم، مرحلة التمويل، القطاعات، والمحافظات المتاحة.",
+          "حط رابط التقديم الرسمي لكل جهة.",
+          "احفظهم في ملف `ecosystem_seed.json`."
+        ],
+        stepsEn: [
+          "List 20 active startup accelerators and VCs in Egypt.",
+          "Document funding stage, target sectors, and regional coverage for each.",
+          "Verify official application URLs.",
+          "Save as `ecosystem_seed.json`."
+        ],
+        outputsAr: [
+          "ملف `ecosystem_seed.json` فيه 20 جهة استثمارية وحاضنة أعمال حقيقية."
+        ],
+        outputsEn: [
+          "`ecosystem_seed.json` with 20 verified Egyptian ecosystem entities."
+        ],
+        prepAr: "ابدأ جهز ملف ربط المشروع برؤية مصر 2030.",
+        prepEn: "Prepare the Egypt Vision 2030 alignment matrix next.",
+        resAr: "تقارير بيئة ريادة الأعمال في مصر (MAGNiTT / ITIDA)",
+        resEn: "Egyptian Startup Ecosystem Reports (MAGNiTT / ITIDA)"
+      },
+      {
+        id: "W2-T5-B", week: 2, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 2 - يوم 5", deadlineEn: "Week 2 - Day 5",
+        titleAr: "كتابة وثيقة ربط المشروع بمحاور رؤية مصر 2030",
+        titleEn: "Draft Egypt Vision 2030 Alignment Document",
+        whyAr: "بتقوي موقف المشروع جداً في التقييم وقدام أي جهة داعمة أو مسابقة.",
+        whyEn: "Strengthens the project's strategic value for academic evaluation, competitions, and institutional partners.",
+        reqAr: "ربط كل جزء في التطبيق بالـ 4 محاور لرؤية مصر 2030 (الابتكار، تشغيل الشباب، التحول الرقمي، وتنمية المحافظات).",
+        reqEn: "Map platform features to the 4 pillars of Egypt Vision 2030 with clear impact metrics.",
+        stepsAr: [
+          "اربط مجتمع الستارت أبس والـ AI بمحور الابتكار وريادة الأعمال.",
+          "اربط ركن المواهب والنيورال نتورك بمحور تشغيل الشباب.",
+          "اربط منصة الويب السريعة بمحور التحول الرقمي.",
+          "اربط فلتر المحافظات بمحور تنمية كل محافظات مصر بره القاهرة."
+        ],
+        stepsEn: [
+          "Map Startup Feed & AI to Innovation & Entrepreneurship.",
+          "Map Talent Wall & Neural Net matching to Youth Employment.",
+          "Map accessible Web App to Digital Transformation.",
+          "Map Governorate Filters to Regional Development outside Cairo."
+        ],
+        outputsAr: [
+          "وثيقة رؤية مصر 2030 جاهزة للعرض والـ Pitch Deck."
+        ],
+        outputsEn: [
+          "Vision 2030 Strategic Alignment document."
+        ],
+        prepAr: "جهز محتوى بوستات تجريبية لتنشيط الموقع في الأسبوع التالت.",
+        prepEn: "Draft realistic seed posts for Week 3.",
+        resAr: "محاور رؤية مصر 2030 (وزارة التخطيط)",
+        resEn: "Egypt Vision 2030 Official Framework"
+      },
+
+      // ==================== WEEK 3 ====================
+      {
+        id: "W3-T1-A", week: 3, track: "T1", assignee: "A", comp: "UI",
+        deadlineAr: "الأسبوع 3 - يوم 3", deadlineEn: "Week 3 - Day 3",
+        titleAr: "تصميم شاشة البروفايل المرن وكارت المشاركة (Café Pass)",
+        titleEn: "Design Unified Profile & Shareable Café Pass UI",
+        whyAr: "البروفايل الواحد بيخلي اليوزر يعرض مشروعه ومعرض أعماله مع بعض، وكارت الكافيه بيخلي الناس تشير الموقع على LinkedIn.",
+        whyEn: "Lets one profile showcase both a startup and a portfolio, while the Café Pass drives organic LinkedIn sharing.",
+        reqAr: "تصميم صفحة البروفايل الموحد وزرار 'متاح للشغل' وتصميم كارت حجز الكرسي في الكافيه.",
+        reqEn: "Design Unified Profile page, 'Open to Work' switch, and Shareable Café Pass card in Figma.",
+        stepsAr: [
+          "صمم هيدر البروفايل بالاسم والمحافظة وزرار التبديل (`متاح لفرص شغل / شراكة`).",
+          "صمم كارت الستارت أب وكارت معرض الأعمال (Portfolio) في نفس الصفحة.",
+          "صمم كارت شيك مكتوب عليه 'حجزت كرسي في Startup Café' عشان يتشير على السوشيال ميديا."
+        ],
+        stepsEn: [
+          "Design profile header with name, governorate, and `Open to Work` toggle.",
+          "Design Startup Card and Portfolio Showcase grid on the same page.",
+          "Design Shareable Café Pass card sized for LinkedIn and Stories."
+        ],
+        outputsAr: [
+          "تصميم البروفايل المرن وكارت المشاركة على Figma."
+        ],
+        outputsEn: [
+          "High-Fidelity Unified Profile & Café Pass Figma designs."
+        ],
+        prepAr: "سلم التصميم لمطور الفرونت إند (T2-B).",
+        prepEn: "Hand off designs to Frontend Dev (T2-B).",
+        resAr: "تصميم صفحات البروفايل (Bento.me / Read.cv)",
+        resEn: "Modern Profile UI Layouts (Bento.me / Read.cv)"
+      },
+      {
+        id: "W3-T1-B", week: 3, track: "T1", assignee: "B", comp: "UI",
+        deadlineAr: "الأسبوع 3 - يوم 5", deadlineEn: "Week 3 - Day 5",
+        titleAr: "تصميم واجهة ركن المواهب ودليل المستثمرين",
+        titleEn: "Design Talent Showcase Wall & Investors Bridge UI",
+        whyAr: "بيفصل الباحثين عن شغل والمستثمرين في مساحات منظمة بدل ما يعملوا زحمة في الـ Feed.",
+        whyEn: "Keeps job-seeking portfolios and investor directories cleanly separated from the main discussion feed.",
+        reqAr: "تصميم كروت المواهب (بمعاينة البورتفوليو ونسبة توافق النيورال نتورك) وكروت المستثمرين.",
+        reqEn: "Design Talent Cards (with portfolio previews & Neural Net match badge) and Investor Directory cards.",
+        stepsAr: [
+          "صمم كارت الموهبة وفيه أهم 3 أعمال، المهارات، وبادج نسبة التوافق من الـ Neural Network.",
+          "صمم شريط فلترة بالتخصص والمحافظة.",
+          "صمم كارت المستثمر / الـ Accelerator بمرحلة التمويل وزرار التقديم."
+        ],
+        stepsEn: [
+          "Design Talent Card showing 3 portfolio thumbnails, skills, and Neural Net match score badge.",
+          "Design specialty & governorate filter bar.",
+          "Design Investor/Accelerator card with funding stage and apply CTA."
+        ],
+        outputsAr: [
+          "تصميمات ركن المواهب وجسر المستثمرين على Figma."
+        ],
+        outputsEn: [
+          "High-Fidelity Figma screens for Talent Wall & Investors Bridge."
+        ],
+        prepAr: "استعد لتصميم واجهة الشات ومساعد الباريستا في الأسبوع الرابع.",
+        prepEn: "Prepare to design Direct Inbox and Barista widget in Week 4.",
+        resAr: "تصميم معارض الأعمال (Behance Grids)",
+        resEn: "Portfolio Grid UI Patterns"
+      },
+      {
+        id: "W3-T2-A", week: 3, track: "T2", assignee: "A", comp: "JS",
+        deadlineAr: "الأسبوع 3 - يوم 4", deadlineEn: "Week 3 - Day 4",
+        titleAr: "برمجة الـ Feed التفاعلي وعرض تاجات الصور بالـ JS",
+        titleEn: "Build Live Feed, Classification Filters & AI Image Tags in JS",
+        whyAr: "هنا اليوزر بيشوف البوستات متصنفة حسب اهتماماته، ولما يرفع صورة بيشوف التاجات بتطلعله أوتوماتيك.",
+        whyEn: "Delivers the personalized classified feed and displays auto-generated AI image tags during post creation.",
+        reqAr: "بناء صفحة الـ Feed الرئيسية بالجافا سكريبت وربطها بـ APIs البوستات و API قراءة الصور.",
+        reqEn: "Code the interactive Feed page and Post Composer wired to Posts and Image Tagging APIs.",
+        stepsAr: [
+          "اربط تابات الـ Feed (لك، مشكلة وحل، محافظتك، فرص) بـ `GET /api/posts`.",
+          "في صندوق كتابة البوست: أول ما اليوزر يختار صورة، ارفعها وابعتها لـ `/api/ai/tag-image` واعرض التاجات تحتها.",
+          "اسمح لليوزر يمسح أي تاج مش عاجبه أو يزود تاج بإيده قبل النشر.",
+          "خلي الضغط على أي تاج يفلتر البوستات اللي فيها نفس التاج."
+        ],
+        stepsEn: [
+          "Wire Feed filter tabs (For You, Problem & Solution, My Governorate, Opportunities) to `GET /api/posts`.",
+          "In Post Composer, upload selected image, call `/api/ai/tag-image`, and display returned tag chips.",
+          "Let users remove or add tags before clicking Publish.",
+          "Enable clicking any hashtag to filter matching posts."
+        ],
+        outputsAr: [
+          "صفحة Feed حية متصلة بالداتابيز.",
+          "رفع صور مع توليد وتعديل التاجات أوتوماتيك."
+        ],
+        outputsEn: [
+          "Live database-backed Social Feed.",
+          "Post Composer with real-time AI image tags."
+        ],
+        prepAr: "ضيف زرار مشاركة لينك البوست.",
+        prepEn: "Add copy-link button to post cards.",
+        resAr: "React Fetch & State Updates • File Upload Preview in JS",
+        resEn: "React Fetch & State Updates • File Upload Preview in JS"
+      },
+      {
+        id: "W3-T2-B", week: 3, track: "T2", assignee: "B", comp: "JS",
+        deadlineAr: "الأسبوع 3 - يوم 5", deadlineEn: "Week 3 - Day 5",
+        titleAr: "برمجة صفحة البروفايل المرن وكارت المشاركة بالجافا سكريبت",
+        titleEn: "Code Unified Flexible Profile & Shareable Café Pass in JS",
+        whyAr: "بتدي اليوزر مرونة يضيف ستارت أب وبورتفوليو في صفحة واحدة ويشيرها بلينك.",
+        whyEn: "Gives users one flexible URL for both their startup and portfolio, plus a shareable Café Pass.",
+        reqAr: "برمجة صفحة `/profile/[id]` ونموذج تعديل البروفايل وتوليد كارت المشاركة.",
+        reqEn: "Build `/profile/[id]` view, profile editor with `Open to Work` toggle, and Shareable Café Pass.",
+        stepsAr: [
+          "اعمل صفحة `/profile/[id]` تعرض كارت الستارت أب ومعرض الأعمال بتاجات الصور.",
+          "اعمل فورم التعديل وزرار `متاح لفرص شغل / شراكة`.",
+          "اربط رفع صور البورتفوليو بـ API قراءة الصور عشان كل عمل ياخد تاجاته.",
+          "اعمل كارت 'حجز كرسي في الكافيه' مع زرار نسخ اللينك."
+        ],
+        stepsEn: [
+          "Build `/profile/[id]` displaying Startup Card and tagged Portfolio items.",
+          "Implement profile edit form with `Open to Work / Partnership` switch.",
+          "Wire portfolio image uploads to `/api/ai/tag-image`.",
+          "Build Shareable Café Pass with one-click link copy."
+        ],
+        outputsAr: [
+          "صفحة بروفايل مرنة شغالة بالكامل.",
+          "كارت مشاركة Café Pass جاهز للنشر."
+        ],
+        outputsEn: [
+          "Complete Unified Profile page.",
+          "Shareable Café Pass component."
+        ],
+        prepAr: "استعد لبناء صفحتي المواهب والمستثمرين في الأسبوع الرابع.",
+        prepEn: "Prepare to build Talent Wall and Investors Bridge pages in Week 4.",
+        resAr: "Next.js Dynamic Routes `[id]` • Clipboard API in JS",
+        resEn: "Next.js Dynamic Routes `[id]` • Clipboard API in JS"
+      },
+      {
+        id: "W3-T3-A", week: 3, track: "T3", assignee: "A", comp: "BE",
+        deadlineAr: "الأسبوع 3 - يوم 4", deadlineEn: "Week 3 - Day 4",
+        titleAr: "بناء APIs ركن المواهب ودليل المستثمرين (Talents & Bridge APIs)",
+        titleEn: "Build Talent Wall & Investors Bridge Query APIs",
+        whyAr: "عشان نضمن إن الناس اللي مفعّلة زرار الشغل بس هما اللي يظهروا في ركن المواهب.",
+        whyEn: "Ensures only users who opted into `is_open_to_work` appear in the Talent Showcase.",
+        reqAr: "برمجة `GET /api/talents` و `GET /api/bridge` مع الفلترة بالتخصص والمحافظة والتاجات.",
+        reqEn: "Build `GET /api/talents` and `GET /api/bridge` with specialty, governorate, and tag filters.",
+        stepsAr: [
+          "اعمل `GET /api/talents` يجيب البروفايلات اللي فيها `is_open_to_work = true`.",
+          "ضيف فلترة بالمحافظة والتخصص وتاجات البورتفوليو.",
+          "اعمل `GET /api/bridge` يجيب المستثمرين والـ Accelerators من جدول `ecosystem_directory`.",
+          "اختبر الاستعلامات واتأكد من سرعتها."
+        ],
+        stepsEn: [
+          "Build `GET /api/talents` querying profiles where `is_open_to_work = true`.",
+          "Add filters for governorate, specialty, and portfolio tags.",
+          "Build `GET /api/bridge` querying `ecosystem_directory`.",
+          "Test endpoints via Postman."
+        ],
+        outputsAr: [
+          "APIs جاهزة لركن المواهب ودليل المستثمرين."
+        ],
+        outputsEn: [
+          "Working APIs for Talent Showcase and Investors Bridge."
+        ],
+        prepAr: "جهز API الشات المباشر مع زميلك.",
+        prepEn: "Coordinate with T3-B on real-time messaging APIs.",
+        resAr: "Supabase Filtering & Query Params",
+        resEn: "Supabase Filtering & Query Params"
+      },
+      {
+        id: "W3-T3-B", week: 3, track: "T3", assignee: "B", comp: "BE",
+        deadlineAr: "الأسبوع 3 - يوم 5", deadlineEn: "Week 3 - Day 5",
+        titleAr: "تفعيل الشات المباشر اللحظي (Real-time Messaging)",
+        titleEn: "Implement Real-Time Direct Messaging Backend",
+        whyAr: "بيخلي الستارت أب تتواصل مع الموهبة أو المستثمر مباشرة جوه الموقع من غير ما نتدخل بينهم.",
+        whyEn: "Enables direct 1-on-1 communication between startups, talents, and investors with zero platform interference.",
+        reqAr: "تفعيل Supabase Realtime على جدول الرسائل وبناء APIs إرسال وجلب المحادثات.",
+        reqEn: "Enable Supabase Realtime on `messages` and build conversation/message endpoints.",
+        stepsAr: [
+          "اعمل API بدء محادثة جديدة بين اتنين مستخدمين.",
+          "اعمل `POST /api/messages` لحفظ الرسالة في الداتابيز.",
+          "فعل Supabase Realtime عشان الرسالة تظهر عند الطرف التاني في نفس اللحظة.",
+          "اعمل عداد للرسائل غير المقروءة."
+        ],
+        stepsEn: [
+          "Build endpoint to start or fetch a 1-on-1 conversation.",
+          "Build `POST /api/messages` to persist messages.",
+          "Enable Supabase Realtime subscription for instant delivery.",
+          "Add unread message count query."
+        ],
+        outputsAr: [
+          "باك إند شات فوري شغال لحظياً.",
+          "Hook جاهز للفرونت إند لاستقبال الرسائل."
+        ],
+        outputsEn: [
+          "Real-time messaging backend.",
+          "Ready-to-use React subscription hook."
+        ],
+        prepAr: "سلم الـ Hook لفريق الفرونت إند (T2-B) لبناء صفحة الـ Inbox.",
+        prepEn: "Hand off chat hook to Frontend (T2-B) for the Inbox UI.",
+        resAr: "Supabase Realtime Subscriptions Docs",
+        resEn: "Supabase Realtime Subscriptions Docs"
+      },
+      {
+        id: "W3-T4-A", week: 3, track: "T4", assignee: "A", comp: "NN",
+        deadlineAr: "الأسبوع 3 - يوم 4", deadlineEn: "Week 3 - Day 4",
+        titleAr: "تشغيل الـ Neural Network كـ API لترتيب الـ Feed (Feed Inference)",
+        titleEn: "Deploy Neural Network Inference API for Feed Ranking",
+        whyAr: "بيربط موديل النيورال نتورك بتاع مشروع المادة بالـ Feed الحقيقي عشان يرتب البوستات حسب توافقها مع اليوزر.",
+        whyEn: "Connects the trained Neural Network to the live Feed to rank posts by predicted user relevance.",
+        reqAr: "بناء Endpoint يستقبل بيانات اليوزر والبوستات، يدخلها على موديل الـ Neural Network، ويرجع البوستات مترتبة.",
+        reqEn: "Build an inference endpoint feeding user + post features into the trained Neural Network to sort 'For You' posts.",
+        stepsAr: [
+          "اعمل خدمة بايثون خفيفة (FastAPI) أو ONNX Runtime في Node.js تشغل موديل الـ Neural Network المدرب.",
+          "مرر بيانات اليوزر (اهتماماته ومحافظته) مع بيانات كل بوست للموديل.",
+          "رتب البوستات تنازلياً حسب النتيجة (Score) اللي طلعها الموديل.",
+          "اتأكد إن وقت التوقع (Inference Time) أقل من 150 مللي ثانية."
+        ],
+        stepsEn: [
+          "Load the trained Neural Network via FastAPI microservice or ONNX Runtime in Node.js.",
+          "Pass user features (interests, governorate) + post features into the model.",
+          "Sort posts descending by the Neural Network's predicted relevance score.",
+          "Verify inference latency stays under 150ms."
+        ],
+        outputsAr: [
+          "API توقع (Inference) شغال بيرتب الـ Feed باستخدام الـ Neural Network."
+        ],
+        outputsEn: [
+          "Live Neural Network inference endpoint ranking 'For You' feed posts."
+        ],
+        prepAr: "نسق مع الباك إند لربط الترتيب ده بتاب 'لك'.",
+        prepEn: "Coordinate with Backend to wire ranking into the 'For You' tab.",
+        resAr: "FastAPI Model Serving / ONNX Runtime Web & Node",
+        resEn: "FastAPI Model Serving / ONNX Runtime Web & Node"
+      },
+      {
+        id: "W3-T4-B", week: 3, track: "T4", assignee: "B", comp: "NN",
+        deadlineAr: "الأسبوع 3 - يوم 5", deadlineEn: "Week 3 - Day 5",
+        titleAr: "استخدام الـ Neural Network في ترشيح المواهب للستارت أبس",
+        titleEn: "Use Neural Network for Startup-Talent Compatibility Matching",
+        whyAr: "ده التطبيق العملي التاني لمشروع المادة: الموديل بيحسب نسبة التوافق بين الستارت أب وكل موهبة ويرشح أعلى 10.",
+        whyEn: "Second core application of the course Neural Network: predicts startup-talent match percentages and surfaces the top 10.",
+        reqAr: "بناء `GET /api/talents/recommended` بيستخدم الـ Neural Network لحساب نسبة التوافق (مثلاً 92% توافق) وعرضها على كارت الموهبة.",
+        reqEn: "Build `GET /api/talents/recommended` using the Neural Network to compute match percentages (e.g., 92% Match) for startups.",
+        stepsAr: [
+          "حول بيانات الستارت أب (مجالها ومحافظتها) وبيانات كل موهبة متاحة للشغل لـ Feature Vectors.",
+          "دخلهم على موديل الـ Neural Network لحساب نسبة التوافق من 0% لـ 100%.",
+          "رجع أعلى 10 مواهب مع سبب التوافق (مثلاً: 'توافق 94% • نفس التخصص والمحافظة').",
+          "اختبر الترشيحات على 15 بروفايل تجريبي."
+        ],
+        stepsEn: [
+          "Encode startup attributes and `is_open_to_work` talent profiles into feature vectors.",
+          "Run batch inference through the Neural Network to output 0–100% compatibility scores.",
+          "Return top 10 candidates with human-readable match badges.",
+          "Validate scores across 15 test startup/talent pairs."
+        ],
+        outputsAr: [
+          "API ترشيح المواهب بالـ Neural Network (`GET /api/talents/recommended`).",
+          "نسبة توافق مئوية بتظهر لكل موهبة مرشحة."
+        ],
+        outputsEn: [
+          "Neural Network talent recommendation API (`GET /api/talents/recommended`).",
+          "Percentage match score displayed on recommended talent cards."
+        ],
+        prepAr: "سجل نتائج الاختبارات دي عشان تتحط في عرض مشروع المادة.",
+        prepEn: "Log sample match outputs for the course project presentation.",
+        resAr: "Batch Inference in PyTorch / ONNX • Recommendation Scoring",
+        resEn: "Batch Inference in PyTorch / ONNX • Recommendation Scoring"
+      },
+      {
+        id: "W3-T5-A", week: 3, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 3 - يوم 4", deadlineEn: "Week 3 - Day 4",
+        titleAr: "كتابة 25 بوست تجريبي و 10 بروفايلات لتنشيط الموقع",
+        titleEn: "Author 25 Seed Posts & 10 Demo Profiles Across Egypt",
+        whyAr: "عشان أول ما نفتح الموقع للمستخدمين أو للدكاترة يلاقوه مليان نقاشات حقيقية ومواهب من محافظات مختلفة.",
+        whyEn: "Ensures the platform looks active and realistic during demos and beta launch.",
+        reqAr: "تجهيز 10 حسابات تجريبية (مؤسسين ومواهب من القاهرة والمنصورة وأسيوط وإسكندرية) و 25 بوست وصور.",
+        reqEn: "Create 10 demo profiles across Egyptian governorates plus 25 realistic posts and sample images.",
+        stepsAr: [
+          "اعمل بيانات 5 مؤسسين ستارت أبس و 5 شباب عندهم بورتفوليو.",
+          "اكتب 25 بوست متنوع (مشاكل تقنية، تسويق، طلب رأي في UI).",
+          "جهز صور حقيقية (سكرين شوت واجهات ومخططات) لاختبار التاجات.",
+          "احفظهم في ملف `seed_content.json`."
+        ],
+        stepsEn: [
+          "Draft 5 startup founder profiles and 5 talent profiles with portfolios.",
+          "Write 25 realistic posts covering tech, marketing, and UI feedback.",
+          "Gather sample UI and diagram images to test auto-tagging.",
+          "Save into `seed_content.json`."
+        ],
+        outputsAr: [
+          "ملف `seed_content.json` جاهز للرفع في الداتابيز."
+        ],
+        outputsEn: [
+          "`seed_content.json` ready for database seeding."
+        ],
+        prepAr: "نسق مع الباك إند لرفع الداتا دي.",
+        prepEn: "Coordinate with Backend to run the seed script.",
+        resAr: "استراتيجيات إطلاق المجتمعات (Community Seeding)",
+        resEn: "Community Seeding Playbooks"
+      },
+      {
+        id: "W3-T5-B", week: 3, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 3 - يوم 5", deadlineEn: "Week 3 - Day 5",
+        titleAr: "تحديد نموذج العمل (Business Model) بدون عمولات على التعاملات",
+        titleEn: "Define Lean Business Model Canvas (Zero Deal Commissions)",
+        whyAr: "بيوضح إزاي المشروع يكسب ويكمل في المستقبل مع الحفاظ على وعدنا إننا مش بنتدخل في صفقات الناس.",
+        whyEn: "Shows long-term sustainability while keeping core networking and hiring commission-free.",
+        reqAr: "كتابة الـ Lean Canvas وتحديد مصادر الدخل المستقبلية (باقات Pro للستارت أبس ورعاية حاضنات الأعمال).",
+        reqEn: "Complete a Lean Canvas outlining Phase 2 revenue streams (Startup Pro tools, sponsored accelerator cohorts).",
+        stepsAr: [
+          "ثبت القاعدة الأساسية: الاستخدام الأساسي مجاني ومفيش عمولات على التوظيف أو الاستثمار.",
+          "حدد مصادر دخل المرحلة الثانية: باقات إحصائيات Pro للستارت أبس وإعلانات برامج الـ Accelerators.",
+          "ارسم الـ Lean Canvas في صفحة واحدة."
+        ],
+        stepsEn: [
+          "Lock core principle: free networking/hiring with zero transaction fees.",
+          "Define Phase 2 monetization: Startup Pro analytics and featured Accelerator slots.",
+          "Complete a 1-page Lean Canvas."
+        ],
+        outputsAr: [
+          "وثيقة Lean Business Model Canvas كاملة."
+        ],
+        outputsEn: [
+          "Complete Lean Business Model Canvas."
+        ],
+        prepAr: "ابدأ جهز الـ Pitch Deck في الأسبوع الرابع.",
+        prepEn: "Start building the Pitch Deck in Week 4.",
+        resAr: "Lean Canvas Framework",
+        resEn: "Lean Canvas Framework"
+      },
+
+      // ==================== WEEK 4 ====================
+      {
+        id: "W4-T1-A", week: 4, track: "T1", assignee: "A", comp: "UI",
+        deadlineAr: "الأسبوع 4 - يوم 3", deadlineEn: "Week 4 - Day 3",
+        titleAr: "تصميم واجهة الشات المباشر ونافذة الباريستا الجانبية",
+        titleEn: "Design Direct Inbox & Floating AI Barista Widget UI",
+        whyAr: "عشان التواصل بين الناس يبقى سهل، ومساعد الباريستا يفضل موجود في جنب الشاشة يجاوب على أي سؤال.",
+        whyEn: "Makes 1-on-1 messaging effortless and keeps the AI Barista helper accessible on any page.",
+        reqAr: "تصميم صفحة الرسائل (Inbox) ونافذة شات الباريستا العائمة بكروت ترشيح الأشخاص.",
+        reqEn: "Design split-pane Inbox UI and slide-over AI Barista chat widget with quick prompt buttons.",
+        stepsAr: [
+          "صمم صفحة الشات (قائمة المحادثات يمين والمحادثة المفتوحة شمال).",
+          "صمم نافذة شات الباريستا الجانبية بأزرار أسئلة جاهزة.",
+          "صمم كارت مصغر يظهر جوه شات الباريستا لما يرشحلك شخص معين."
+        ],
+        stepsEn: [
+          "Design split-pane Inbox layout in warm café tones.",
+          "Design floating AI Barista chat drawer with quick-question chips.",
+          "Design mini profile cards rendered inside Barista replies."
+        ],
+        outputsAr: [
+          "تصميمات الشات ومساعد الباريستا على Figma."
+        ],
+        outputsEn: [
+          "High-Fidelity Figma designs for Inbox & Barista widget."
+        ],
+        prepAr: "سلم التصميمات لمطور الفرونت إند (T2-B).",
+        prepEn: "Hand off designs to Frontend Dev (T2-B).",
+        resAr: "تصميم نوافذ الشات (Chat Widget UX)",
+        resEn: "Chat Widget UX Best Practices"
+      },
+      {
+        id: "W4-T1-B", week: 4, track: "T1", assignee: "B", comp: "UI",
+        deadlineAr: "الأسبوع 4 - يوم 5", deadlineEn: "Week 4 - Day 5",
+        titleAr: "تصميم ويدجت 'نبض المحافظات' ومراجعة كل شاشات الموقع",
+        titleEn: "Design 'Egypt Startup Pulse' Widget & Full UI Audit",
+        whyAr: "بيبين نشاط الستارت أبس في كل محافظات مصر قدام عين اليوزر وبيخدم رؤية 2030.",
+        whyEn: "Visualizes real-time startup activity across Egyptian governorates and ensures visual polish.",
+        reqAr: "تصميم ويدجت نبض المحافظات في القائمة الجانبية ومراجعة تناسق الألوان والخطوط في كل الصفحات.",
+        reqEn: "Design the sidebar Governorate Pulse widget and audit spacing/colors across all screens.",
+        stepsAr: [
+          "صمم كارت صغير بيعرض أكتر المحافظات نشاطاً الآن (القاهرة، المنصورة، أسيوط، إسكندرية).",
+          "صمم أشكال التحميل (Skeleton Loaders) للكروت.",
+          "راجع كل الشاشات على مقاس الموبايل واللابتوب."
+        ],
+        stepsEn: [
+          "Design compact Governorate Pulse sidebar card with click-to-filter bars.",
+          "Design warm-toned Skeleton Loaders.",
+          "Audit all screens across desktop and mobile viewports."
+        ],
+        outputsAr: [
+          "تصميم ويدجت نبض المحافظات + مراجعة بصرية شاملة."
+        ],
+        outputsEn: [
+          "Startup Pulse widget design + completed UI audit."
+        ],
+        prepAr: "جهز Mockups للموقع عشان تتحط في الـ Pitch Deck.",
+        prepEn: "Export device mockups for the Pitch Deck.",
+        resAr: "UI QA Checklist",
+        resEn: "UI QA Checklist"
+      },
+      {
+        id: "W4-T2-A", week: 4, track: "T2", assignee: "A", comp: "JS",
+        deadlineAr: "الأسبوع 4 - يوم 4", deadlineEn: "Week 4 - Day 4",
+        titleAr: "برمجة صفحتي ركن المواهب وجسر المستثمرين بالجافا سكريبت",
+        titleEn: "Code Talent Showcase & Investors Bridge Pages in JS",
+        whyAr: "بتربط قسم المواهب بترشيحات الـ Neural Network وبتعرض دليل المستثمرين بشكل منظم.",
+        whyEn: "Connects the Talent Wall to Neural Network recommendations and renders the Investors directory.",
+        reqAr: "برمجة صفحات `/talents` و `/bridge` بـ React/JS وربطهم بالـ APIs والفلاتر.",
+        reqEn: "Build `/talents` (with Neural Net match badges) and `/bridge` pages wired to backend APIs.",
+        stepsAr: [
+          "اعمل صفحة `/talents` واعرض فيها قسم 'مرشحون لك بالـ Neural Network' فوق وبنسبة التوافق.",
+          "اربط فلاتر التخصص والمحافظة والتاجات.",
+          "اعمل صفحة `/bridge` لعرض المستثمرين والـ Accelerators.",
+          "اربط زرار 'تواصل مباشر' ليفتح شات فوري مع الموهبة."
+        ],
+        stepsEn: [
+          "Build `/talents` featuring a top 'Neural Network Top Matches' section with percentage badges.",
+          "Wire specialty, governorate, and tag filters.",
+          "Build `/bridge` directory page for VCs and Accelerators.",
+          "Wire 'Direct Message' buttons to open instant chat threads."
+        ],
+        outputsAr: [
+          "صفحتا `/talents` و `/bridge` شغالين بالكامل."
+        ],
+        outputsEn: [
+          "Live `/talents` and `/bridge` pages."
+        ],
+        prepAr: "اربط عداد نبض المحافظات في القائمة الجانبية.",
+        prepEn: "Wire Governorate Pulse counter in the sidebar.",
+        resAr: "React Filter State • Dynamic Grid Rendering",
+        resEn: "React Filter State • Dynamic Grid Rendering"
+      },
+      {
+        id: "W4-T2-B", week: 4, track: "T2", assignee: "B", comp: "JS",
+        deadlineAr: "الأسبوع 4 - يوم 5", deadlineEn: "Week 4 - Day 5",
+        titleAr: "برمجة واجهة الشات المباشر ونافذة الباريستا العائمة بالجافا سكريبت",
+        titleEn: "Code Real-Time Inbox & Floating AI Barista Widget in JS",
+        whyAr: "بيفعل التواصل اللحظي بين الأعضاء وبيخلي بوت الباريستا يجاوب على أسئلتهم في أي صفحة.",
+        whyEn: "Delivers live 1-on-1 chat and makes the AI Barista helper interactive on every page.",
+        reqAr: "برمجة صفحة `/messages` ومكون `FloatingBaristaWidget` بـ React/JS.",
+        reqEn: "Build `/messages` Inbox page and global `FloatingBaristaWidget` in React/JS.",
+        stepsAr: [
+          "اعمل صفحة `/messages` واربطها بـ Supabase Realtime لاستقبال الرسائل لحظياً.",
+          "اعمل أيقونة الباريستا العائمة في جنب الشاشة.",
+          "اربط شات الباريستا بـ `POST /api/ai/barista` واعرض كروت الأشخاص المقترحين جوه الرد."
+        ],
+        stepsEn: [
+          "Build `/messages` Inbox wired to Supabase Realtime.",
+          "Build corner floating Barista button and drawer.",
+          "Connect Barista chat to `POST /api/ai/barista` rendering clickable profile cards."
+        ],
+        outputsAr: [
+          "شات مباشر لحظي شغال.",
+          "مساعد الباريستا العائم شغال في كل الموقع."
+        ],
+        outputsEn: [
+          "Real-time Inbox UI.",
+          "Global floating AI Barista widget."
+        ],
+        prepAr: "اختبر الشات على الموبايل واللابتوب.",
+        prepEn: "Test chat scroll and responsiveness on mobile.",
+        resAr: "React Realtime Hooks • Floating Chat UI",
+        resEn: "React Realtime Hooks • Floating Chat UI"
+      },
+      {
+        id: "W4-T3-A", week: 4, track: "T3", assignee: "A", comp: "BE",
+        deadlineAr: "الأسبوع 4 - يوم 4", deadlineEn: "Week 4 - Day 4",
+        titleAr: "بناء محرك البحث الشامل وإحصائيات المحافظات",
+        titleEn: "Build Global Search API & Governorate Pulse Endpoint",
+        whyAr: "بيخلي أي يوزر يكتب تاج أو اسم أو محافظة في السيرش يلاقي كل البوستات والمواهب والمستثمرين فوراً.",
+        whyEn: "Lets users search posts, AI image tags, talents, and VCs from one fast search bar.",
+        reqAr: "برمجة `GET /api/search` و `GET /api/pulse` لحساب أعداد الستارت أبس في كل محافظة.",
+        reqEn: "Build `GET /api/search` and `GET /api/pulse` aggregating active counts per governorate.",
+        stepsAr: [
+          "اعمل `GET /api/search?q=...` يدور في تاجات الصور، البوستات، البروفايلات، والمستثمرين.",
+          "اعمل `GET /api/pulse` يحسب عدد الستارت أبس والمواهب في كل محافظة مصرية.",
+          "اعمل Indexes في الداتابيز على التاجات والمحافظة عشان السيرش يبقى سريع."
+        ],
+        stepsEn: [
+          "Build `GET /api/search?q=...` querying AI tags, posts, profiles, and VCs.",
+          "Build `GET /api/pulse` counting active startups and talents per governorate.",
+          "Add database indexes on tag arrays and governorate columns."
+        ],
+        outputsAr: [
+          "API بحث شامل فائق السرعة.",
+          "API إحصائيات المحافظات."
+        ],
+        outputsEn: [
+          "Indexed Global Search API.",
+          "Governorate Pulse aggregation API."
+        ],
+        prepAr: "جهز رفع داتا التأسيس مع زميلك.",
+        prepEn: "Coordinate database seeding with T3-B.",
+        resAr: "PostgreSQL Indexes • SQL Group By Aggregation",
+        resEn: "PostgreSQL Indexes • SQL Group By Aggregation"
+      },
+      {
+        id: "W4-T3-B", week: 4, track: "T3", assignee: "B", comp: "BE",
+        deadlineAr: "الأسبوع 4 - يوم 5", deadlineEn: "Week 4 - Day 5",
+        titleAr: "رفع الداتا التأسيسية (Seeding) وتوثيق خطة الـ Security",
+        titleEn: "Run Database Seeding & Document Phase 2 Security Plan",
+        whyAr: "بيملا الموقع بالداتا الحقيقية والتجريبية وبيوثق إن مرحلة الـ Security المتقدمة مخصصة لمتخصص لاحقاً.",
+        whyEn: "Populates the database with real ecosystem data and documents the Phase 2 Security Specialist handover.",
+        reqAr: "تشغيل سكربت رفع `ecosystem_seed.json` و `seed_content.json` وكتابة ملف `SECURITY_ROADMAP.md`.",
+        reqEn: "Run seed script for VCs & demo posts, and write `SECURITY_ROADMAP.md`.",
+        stepsAr: [
+          "اكتب سكربت يرفع بيانات المستثمرين والبوستات التجريبية للداتابيز.",
+          "فعل قواعد الحماية الأساسية في Supabase (كل يوزر يعدل بروفايله وبوستاته بس).",
+          "اكتب ملف `SECURITY_ROADMAP.md` يوضح اعتمادنا على Managed Auth حالياً وتعيين متخصص Security قبل التوسع."
+        ],
+        stepsEn: [
+          "Run idempotent script seeding `ecosystem_seed.json` and `seed_content.json`.",
+          "Enable basic Supabase row policies (users edit only their own records).",
+          "Write `SECURITY_ROADMAP.md` detailing Managed Auth and Phase 2 Security Specialist scope."
+        ],
+        outputsAr: [
+          "داتابيز مليانة داتا جاهزة للعرض.",
+          "ملف `SECURITY_ROADMAP.md` موثق."
+        ],
+        outputsEn: [
+          "Seeded database ready for beta.",
+          "Documented `SECURITY_ROADMAP.md`."
+        ],
+        prepAr: "استعد لرفع الموقع على Vercel في الأسبوع الخامس.",
+        prepEn: "Prepare for Vercel production deployment in Week 5.",
+        resAr: "Database Seeding • Supabase Row Policies",
+        resEn: "Database Seeding • Supabase Row Policies"
+      },
+      {
+        id: "W4-T4-A", week: 4, track: "T4", assignee: "A", comp: "IMG",
+        deadlineAr: "الأسبوع 4 - يوم 4", deadlineEn: "Week 4 - Day 4",
+        titleAr: "تظبيط دقة تاجات الصور ومنع التكرار",
+        titleEn: "Refine Image Tagging Normalization & Related Tags",
+        whyAr: "عشان التاجات تطلع نضيفة وموحدة (مثلاً `#UI_UX` بدل ما تطلع مرة `#UI` ومرة `#ui`) فالسيرش يشتغل بدقة.",
+        whyEn: "Normalizes extracted image hashtags so tag-based search returns accurate, unified results.",
+        reqAr: "توحيد صيغة التاجات اللي بتطلع من الصور واقتراح تاجات مرتبطة عند السيرش.",
+        reqEn: "Normalize Vision AI tag formatting and add related-tag suggestions on search.",
+        stepsAr: [
+          "جرب قراءة الصور على 30 صورة مختلفة من البوستات والبورتفوليو.",
+          "اعمل دالة توحد التاجات وتمنع التكرار.",
+          "ضيف اقتراح تاجات قريبة في السيرش (مثلاً لو بحثت عن `#Mobile` يقترح `#Flutter` و `#UI_UX`)."
+        ],
+        stepsEn: [
+          "Test image tagging across 30 post and portfolio images.",
+          "Add post-processing to deduplicate and normalize tag casing.",
+          "Suggest related tags during search queries."
+        ],
+        outputsAr: [
+          "نظام استخراج تاجات صور موحد ودقيق."
+        ],
+        outputsEn: [
+          "Normalized, high-accuracy image auto-tagging pipeline."
+        ],
+        prepAr: "سجل دقة وسرعة قراءة الصور للتقرير النهائي.",
+        prepEn: "Log image tagging latency & accuracy for final report.",
+        resAr: "String Normalization • Tag Taxonomy Mapping",
+        resEn: "String Normalization • Tag Taxonomy Mapping"
+      },
+      {
+        id: "W4-T4-B", week: 4, track: "T4", assignee: "B", comp: "AI",
+        deadlineAr: "الأسبوع 4 - يوم 5", deadlineEn: "Week 4 - Day 5",
+        titleAr: "برمجة مساعد الباريستا الذكي (`POST /api/ai/barista`)",
+        titleEn: "Build AI Barista Side Assistant (`POST /api/ai/barista`)",
+        whyAr: "بيخلي الباريستا يفهم أسئلة اليوزر بالعامية المصرية (زي: 'عايز ديزاينر في المنصورة') ويطلعله ترشيحات حقيقية.",
+        whyEn: "Lets the Barista understand Egyptian Arabic & English questions and query real community matches.",
+        reqAr: "بناء Endpoint الباريستا الجانبي وربطه ببحث الداتابيز عشان يرشح أشخاص ومستثمرين.",
+        reqEn: "Build `POST /api/ai/barista` with database search tool-calling to recommend people and VCs.",
+        stepsAr: [
+          "اكتب تعليمات الباريستا بالعامية المصرية الودودة والإنجليزي.",
+          "اربطه بدالة بحث في الداتابيز (`searchCommunity`) عشان لما اليوزر يسأل على تخصص أو محافظة يطلعله بروفايلات حقيقية.",
+          "جرب 15 سؤال مختلف بالعامية والإنجليزي واتأكد من دقة الردود."
+        ],
+        stepsEn: [
+          "Configure Barista system persona in Egyptian Arabic and English.",
+          "Equip bot with `searchCommunity` DB lookup tool to return real matching profiles.",
+          "Test 15 colloquial Arabic and English queries."
+        ],
+        outputsAr: [
+          "API مساعد الباريستا الذكي شغال بيرد ويرشح بروفايلات من الداتابيز."
+        ],
+        outputsEn: [
+          "Live AI Barista assistant API returning real database matches."
+        ],
+        prepAr: "اختبر تكامل الباريستا مع الواجهة.",
+        prepEn: "Verify Barista widget integration with Frontend.",
+        resAr: "Function Calling / Tool Use in LLMs",
+        resEn: "Function Calling / Tool Use in LLMs"
+      },
+      {
+        id: "W4-T5-A", week: 4, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 4 - يوم 4", deadlineEn: "Week 4 - Day 4",
+        titleAr: "تجهيز العرض التقديمي (Pitch Deck - 12 شريحة)",
+        titleEn: "Build 12-Slide Pitch Deck (Product, Neural Net & Vision 2030)",
+        whyAr: "ده العرض اللي هتقدموا بيه المشروع للدكاترة أو في أي مسابقة ستارت أبس.",
+        whyEn: "The main presentation deck for academic defense, competitions, and ecosystem partners.",
+        reqAr: "بناء عرض تقديمي من 12 شريحة بيشرح الفكرة، الكافيه، الـ Neural Network، رؤية 2030، وخطة الانتشار.",
+        reqEn: "Create a 12-slide Pitch Deck covering Problem, Café UX, Neural Network matching, Vision 2030, and GTM.",
+        stepsAr: [
+          "رتب الـ 12 شريحة بوضوح وبأقل كلام وأكتر صور.",
+          "حط صور من الموقع الحقيقي ورسمة معمارية الـ Neural Network.",
+          "خصص شريحة لربط المشروع برؤية مصر 2030.",
+          "درب التيم على شرح العرض في 5 دقائق."
+        ],
+        stepsEn: [
+          "Structure 12 visual, concise slides.",
+          "Embed real UI screenshots and the Neural Network architecture diagram.",
+          "Dedicate a slide to Egypt Vision 2030 alignment.",
+          "Rehearse a 5-minute pitch presentation."
+        ],
+        outputsAr: [
+          "ملف Pitch Deck احترافي من 12 شريحة."
+        ],
+        outputsEn: [
+          "Complete 12-slide Pitch Deck."
+        ],
+        prepAr: "جهز خطة الانتشار في المحافظات.",
+        prepEn: "Draft regional rollout plan next.",
+        resAr: "Y Combinator Pitch Deck Structure",
+        resEn: "Y Combinator Pitch Deck Structure"
+      },
+      {
+        id: "W4-T5-B", week: 4, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 4 - يوم 5", deadlineEn: "Week 4 - Day 5",
+        titleAr: "خطة الانتشار في المحافظات (Go-to-Market Plan)",
+        titleEn: "Design Regional Go-to-Market Plan Across Governorates",
+        whyAr: "بتوضح إزاي هنوصل لطلاب ومؤسسين في المنصورة وأسيوط وإسكندرية وطنطا مش القاهرة بس.",
+        whyEn: "Outlines how we reach founders and talents in Mansoura, Assiut, Alexandria, and Tanta.",
+        reqAr: "كتابة خطة 30 يوم للوصول لأول 500 مستخدم عن طريق مراكز Creativa والجامعات الإقليمية.",
+        reqEn: "Write a 30-day GTM playbook targeting Creativa Innovation Hubs and regional universities.",
+        stepsAr: [
+          "اختار 5 محافظات للانطلاق الأول (المنصورة، إسكندرية، أسيوط، طنطا، الإسماعيلية).",
+          "صمم حملة مشاركة كارت الكافيه (Café Pass) على LinkedIn.",
+          "حدد مؤشرات نجاح أول شهر."
+        ],
+        stepsEn: [
+          "Select 5 priority launch governorates outside Cairo.",
+          "Design the viral Café Pass sharing campaign on LinkedIn.",
+          "Define Month-1 traction KPIs."
+        ],
+        outputsAr: [
+          "خطة انتشار عملية لمدة 30 يوماً في المحافظات."
+        ],
+        outputsEn: [
+          "Actionable 30-day regional GTM plan."
+        ],
+        prepAr: "استعد لإطلاق النسخة التجريبية في الأسبوع الخامس.",
+        prepEn: "Prepare for Beta Launch in Week 5.",
+        resAr: "مراكز إبداع مصر الرقمية (Creativa Hubs)",
+        resEn: "Creativa Innovation Hubs Network"
+      },
+
+      // ==================== WEEK 5 ====================
+      {
+        id: "W5-T1-A", week: 5, track: "T1", assignee: "A", comp: "UI",
+        deadlineAr: "الأسبوع 5 - يوم 3", deadlineEn: "Week 5 - Day 3",
+        titleAr: "تصميم بوستات الإطلاق على السوشيال ميديا",
+        titleEn: "Create Social Media Launch Graphics",
+        whyAr: "عشان لما نرفع الموقع، التيم ينزل بوستات شكلها احترافي تجذب الناس تدخل تجرب.",
+        whyEn: "Provides polished visuals for the team to announce the live launch on LinkedIn.",
+        reqAr: "تصميم بوست تعريفي (Carousel) وغلاف LinkedIn بشخصية الباريستا.",
+        reqEn: "Design a 4-slide launch Carousel and LinkedIn banner featuring the Barista mascot.",
+        stepsAr: [
+          "صمم 4 صور تشرح فكرة الكافيه وركن المواهب وجسر المستثمرين.",
+          "صمم غلاف صفحة المشروع على LinkedIn.",
+          "صدر الصور بجودة عالية."
+        ],
+        stepsEn: [
+          "Design a 4-slide Carousel explaining the Café Feed, Talent Wall, and Investors Bridge.",
+          "Design LinkedIn page cover banner.",
+          "Export high-res PNG assets."
+        ],
+        outputsAr: [
+          "حزمة صور الإطلاق جاهزة للنشر."
+        ],
+        outputsEn: [
+          "Ready-to-post launch graphics kit."
+        ],
+        prepAr: "ساعد في أي تعديل بصري أخير في العرض.",
+        prepEn: "Support final visual tweaks in the Pitch Deck.",
+        resAr: "مقاسات صور LinkedIn",
+        resEn: "LinkedIn Image Dimensions Guide"
+      },
+      {
+        id: "W5-T1-B", week: 5, track: "T1", assignee: "B", comp: "UI",
+        deadlineAr: "الأسبوع 5 - يوم 4", deadlineEn: "Week 5 - Day 4",
+        titleAr: "تجربة الموقع مع 8 مستخدمين حقيقيين وتعديل الملاحظات",
+        titleEn: "Run Usability Testing with 8 Users & Ship UI Fixes",
+        whyAr: "بيكشف أي زرار مش واضح أو خطوة بتلخبط المستخدمين قبل التسليم النهائي.",
+        whyEn: "Catches confusing buttons or layout friction with real users before final delivery.",
+        reqAr: "مراقبة 8 مستخدمين بيجربوا الموقع لأول مرة وتعديل أهم 5 ملاحظات بصرية.",
+        reqEn: "Observe 8 first-time users testing the site and resolve top 5 UI friction points.",
+        stepsAr: [
+          "خلي 4 مؤسسين و 4 شباب بيدوروا على شغل يجربوا الموقع قدامك.",
+          "سجل أي حاجة وقفوا عندها أو سألوا عليها.",
+          "عدل أهم 5 ملاحظات مع مطوري الفرونت إند."
+        ],
+        stepsEn: [
+          "Observe 4 founders and 4 job seekers navigating the live site.",
+          "Note any hesitation or confusion.",
+          "Pair with Frontend devs to fix top 5 UI issues."
+        ],
+        outputsAr: [
+          "تقرير تجربة الاستخدام + تطبيق التحسينات النهائية."
+        ],
+        outputsEn: [
+          "Usability findings list + shipped UI fixes."
+        ],
+        prepAr: "اعتماد الشكل النهائي للموقع.",
+        prepEn: "Sign off on final UI.",
+        resAr: "أساسيات اختبار قابلية الاستخدام (Usability Testing)",
+        resEn: "Guerrilla Usability Testing Guide"
+      },
+      {
+        id: "W5-T2-A", week: 5, track: "T2", assignee: "A", comp: "JS",
+        deadlineAr: "الأسبوع 5 - يوم 4", deadlineEn: "Week 5 - Day 4",
+        titleAr: "تسريع الموقع وتظبيط معاينة اللينكات (Performance & Meta Tags)",
+        titleEn: "Optimize JS Performance & Dynamic Link Previews",
+        whyAr: "عشان الموقع يفتح بسرعة على باقة الموبايل، ولما حد يبعت لينك بروفايله على واتساب يظهر بصورة وعنوان شيك.",
+        whyEn: "Ensures fast mobile loading and rich WhatsApp/LinkedIn previews when sharing profile links.",
+        reqAr: "ضغط الصور بـ `next/image` وإضافة Dynamic OpenGraph Meta Tags لصفحات البروفايل والبوستات.",
+        reqEn: "Configure `next/image` lazy-loading and dynamic `generateMetadata` OpenGraph tags.",
+        stepsAr: [
+          "استخدم `next/image` لضغط الصور تلقائياً.",
+          "ضيف `generateMetadata` في صفحة البروفايل عشان اسم اليوزر وصورته يظهروا لما اللينك يتشير.",
+          "افحص الموقع بـ Google Lighthouse واتأكد إن الأداء فوق 90."
+        ],
+        stepsEn: [
+          "Use `next/image` for automatic WebP compression.",
+          "Implement `generateMetadata` on profile routes for rich link sharing.",
+          "Verify 90+ score on Google Lighthouse."
+        ],
+        outputsAr: [
+          "موقع سريع جداً ومعاينات احترافية لكل اللينكات."
+        ],
+        outputsEn: [
+          "Fast web app with rich OpenGraph link previews."
+        ],
+        prepAr: "جهز الكود للرفع النهائي.",
+        prepEn: "Prepare clean build for production deploy.",
+        resAr: "Next.js Image & Metadata Docs",
+        resEn: "Next.js Image & Metadata Docs"
+      },
+      {
+        id: "W5-T2-B", week: 5, track: "T2", assignee: "B", comp: "JS",
+        deadlineAr: "الأسبوع 5 - يوم 5", deadlineEn: "Week 5 - Day 5",
+        titleAr: "رفع الموقع أونلاين على Vercel (Production Launch)",
+        titleEn: "Deploy Live Web App on Vercel",
+        whyAr: "عشان يبقى معانا لينك رسمي شغال 24 ساعة نقدر نفتحه في المناقشة ونبعته لأي حد.",
+        whyEn: "Gives the team a live 24/7 production URL for demos, defense, and public users.",
+        reqAr: "ربط GitHub بـ Vercel، إضافة متغيرات البيئة، واختبار الموقع على اللينك المباشر.",
+        reqEn: "Connect GitHub to Vercel, configure environment variables, and verify the live URL.",
+        stepsAr: [
+          "اربط الريبو بمنصة Vercel.",
+          "حط مفاتيح Supabase و AI API في إعدادات Vercel.",
+          "افتح اللينك المباشر وجرب كل خطوة (دخول -> باريستا -> نشر صورة -> تاجات -> ترشيح النيورال نتورك -> شات)."
+        ],
+        stepsEn: [
+          "Connect GitHub repo to Vercel.",
+          "Add Supabase & AI keys in Vercel Environment Variables.",
+          "Run full end-to-end test on the live production URL."
+        ],
+        outputsAr: [
+          "لينك موقع رسمي شغال 100% أونلاين."
+        ],
+        outputsEn: [
+          "Live, production-ready web URL."
+        ],
+        prepAr: "ابعت اللينك للتيم كله.",
+        prepEn: "Share live URL with the entire team.",
+        resAr: "Vercel Deployment Guide",
+        resEn: "Vercel Deployment Guide"
+      },
+      {
+        id: "W5-T3-A", week: 5, track: "T3", assignee: "A", comp: "BE",
+        deadlineAr: "الأسبوع 5 - يوم 4", deadlineEn: "Week 5 - Day 4",
+        titleAr: "اختبار استقرار السيرفر وتفعيل النسخ الاحتياطي للداتابيز",
+        titleEn: "Verify API Stability & Automated Database Backups",
+        whyAr: "بيضمن إن الموقع ميقعش لو ناس كتير دخلت في نفس الوقت وإن الداتا محفوظة.",
+        whyEn: "Ensures server stability during live demos and protects data with daily backups.",
+        reqAr: "حماية استهلاك الـ AI بـ Rate Limit بسيط وتفعيل النسخ الاحتياطي على Supabase.",
+        reqEn: "Add lightweight rate-limiting on AI routes and verify Supabase daily backups.",
+        stepsAr: [
+          "حط Rate Limit بسيط على `/api/ai/*` (مثلاً 15 طلب في الدقيقة لكل يوزر).",
+          "جرب فتح الموقع من كذا جهاز في نفس اللحظة.",
+          "فعل الـ Backups في لوحة تحكم Supabase."
+        ],
+        stepsEn: [
+          "Add lightweight rate-limiting on `/api/ai/*` endpoints.",
+          "Test concurrent requests across multiple devices.",
+          "Enable automated backups in Supabase."
+        ],
+        outputsAr: [
+          "باك إند مستقر ومؤمّن ضد استنزاف الموارد."
+        ],
+        outputsEn: [
+          "Load-verified backend with AI quota protection."
+        ],
+        prepAr: "تابع السيرفر يوم الإطلاق.",
+        prepEn: "Monitor logs during launch day.",
+        resAr: "API Rate Limiting Basics",
+        resEn: "API Rate Limiting Basics"
+      },
+      {
+        id: "W5-T3-B", week: 5, track: "T3", assignee: "B", comp: "BE",
+        deadlineAr: "الأسبوع 5 - يوم 5", deadlineEn: "Week 5 - Day 5",
+        titleAr: "تحديث روابط Google Login للدومين الرسمي وتسليم التوثيق الفني",
+        titleEn: "Update Production OAuth URLs & Complete Tech Handover Doc",
+        whyAr: "عشان تسجيل الدخول بجوجل يشتغل على اللينك الجديد، ويبقى معانا ملف معماري واضح للمشروع.",
+        whyEn: "Ensures Google Sign-In works on the live domain and documents architecture for future handover.",
+        reqAr: "إضافة رابط Vercel في إعدادات Google OAuth وكتابة ملف `ARCHITECTURE.md`.",
+        reqEn: "Add live domain to Google OAuth redirect allowlist and finalize `ARCHITECTURE.md`.",
+        stepsAr: [
+          "حط لينك Vercel في Google Cloud Console و Supabase Auth.",
+          "جرب تسجيل الدخول بـ Google على اللينك المباشر.",
+          "اكتب ملخص الجداول والـ APIs وخطة تسليم الـ Security في `ARCHITECTURE.md`."
+        ],
+        stepsEn: [
+          "Add production Vercel URL to Google OAuth & Supabase Auth settings.",
+          "Verify live Google Sign-In.",
+          "Complete `ARCHITECTURE.md` including the Phase 2 Security handover section."
+        ],
+        outputsAr: [
+          "تسجيل دخول OAuth شغال على اللينك الرسمي.",
+          "ملف `ARCHITECTURE.md` مكتمل."
+        ],
+        outputsEn: [
+          "Working production Google OAuth.",
+          "Complete `ARCHITECTURE.md` handover file."
+        ],
+        prepAr: "الباك إند جاهز 100%.",
+        prepEn: "Backend 100% launch-ready.",
+        resAr: "Supabase Production Auth Settings",
+        resEn: "Supabase Production Auth Settings"
+      },
+      {
+        id: "W5-T4-A", week: 5, track: "T4", assignee: "A", comp: "NN",
+        deadlineAr: "الأسبوع 5 - يوم 4", deadlineEn: "Week 5 - Day 4",
+        titleAr: "توثيق نتائج وأرقام الـ Neural Network لتقرير مشروع المادة",
+        titleEn: "Document Neural Network Metrics & Evaluation for Course Project",
+        whyAr: "ده الجزء اللي بيضمن الدرجة النهائية في مشروع المادة: إثبات علمي بالأرقام والرسومات لدقة الموديل.",
+        whyEn: "Provides concrete evaluation metrics (Accuracy, Precision, F1-Score, Confusion Matrix) for the course project defense.",
+        reqAr: "حساب مقاييس دقة الـ Neural Network على داتا الاختبار وكتابة تقرير فني مختصر للموديل.",
+        reqEn: "Compute test-set evaluation metrics (Accuracy, F1, ROC-AUC) and write a technical model summary.",
+        stepsAr: [
+          "احسب Accuracy و Precision و Recall و F1-Score للموديل على داتا الاختبار.",
+          "ارسم الـ Confusion Matrix ومنحنيات التدريب.",
+          "اكتب ملخص من صفحتين بيشرح المشكلة، الداتا، معمارية الشبكة، والنتائج."
+        ],
+        stepsEn: [
+          "Compute Accuracy, Precision, Recall, and F1-Score on the held-out test set.",
+          "Generate Confusion Matrix and Loss/Accuracy plots.",
+          "Write a concise 2-page technical report covering problem, dataset, MLP layers, and results."
+        ],
+        outputsAr: [
+          "تقرير فني كامل عن الـ Neural Network جاهز لتسليم المادة.",
+          "رسومات الـ Confusion Matrix والـ Accuracy."
+        ],
+        outputsEn: [
+          "Complete Neural Network technical report for course submission.",
+          "Confusion Matrix & Accuracy charts."
+        ],
+        prepAr: "جهز نفسك لشرح جزء النيورال نتورك في المناقشة.",
+        prepEn: "Prepare to present the Neural Network architecture during defense.",
+        resAr: "Scikit-Learn Classification Metrics & Confusion Matrix",
+        resEn: "Scikit-Learn Classification Metrics & Confusion Matrix"
+      },
+      {
+        id: "W5-T4-B", week: 5, track: "T4", assignee: "B", comp: "IMG",
+        deadlineAr: "الأسبوع 5 - يوم 5", deadlineEn: "Week 5 - Day 5",
+        titleAr: "اختبار شامل لكل أجزاء الـ AI (الصور + النيورال نتورك + الباريستا)",
+        titleEn: "Run End-to-End QA Across Vision Tags, Neural Net & Barista",
+        whyAr: "بيتأكد إن الـ 3 أجزاء الذكية في الموقع شغالين مع بعض بسلاسة ومفيش أي Error وقت العرض.",
+        whyEn: "Verifies that Vision tagging, Neural Net matching, and the Barista chatbot work seamlessly together.",
+        reqAr: "اختبار دورة كاملة: رفع صورة -> تاجات -> ترشيح بالنيورال نتورك -> سؤال الباريستا.",
+        reqEn: "Run full end-to-end QA across image upload tagging, Neural Net recommendations, and Barista queries.",
+        stepsAr: [
+          "ارفع صورة بورتفوليو واتأكد إن التاجات طلعت واتحفظت.",
+          "افتح ركن المواهب واتأكد إن نسبة التوافق بتاعة الـ Neural Network ظاهرة صح.",
+          "اسأل الباريستا الجانبي 5 أسئلة واتأكد إنه بيرد ويرشح بروفايلات."
+        ],
+        stepsEn: [
+          "Upload a portfolio image and verify auto-tags save properly.",
+          "Check Talent Wall to verify Neural Network match scores render accurately.",
+          "Test 5 queries in the Barista widget verifying profile recommendations."
+        ],
+        outputsAr: [
+          "تأكيد جاهزية كل أنظمة الـ AI والنيورال نتورك للإطلاق والمناقشة."
+        ],
+        outputsEn: [
+          "Signed-off QA across Vision AI, Neural Network, and Barista."
+        ],
+        prepAr: "المشروع جاهز تقنياً بالكامل.",
+        prepEn: "AI & Neural Network track 100% ready.",
+        resAr: "End-to-End AI Testing Checklist",
+        resEn: "End-to-End AI Testing Checklist"
+      },
+      {
+        id: "W5-T5-A", week: 5, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 5 - يوم 4", deadlineEn: "Week 5 - Day 4",
+        titleAr: "إطلاق تجريبي مع أول 50 مستخدم حقيقي (Beta Launch)",
+        titleEn: "Run Closed Beta Launch with First 50 Real Users",
+        whyAr: "عشان يبقى معانا أرقام حقيقية ومستخدمين فعليين على الموقع وقت العرض.",
+        whyEn: "Generates real user traction, live posts, and feedback prior to final presentation.",
+        reqAr: "دعوة 50 مؤسس وموهبة لتجربة اللينك المباشر ونشر بوستاتهم ومشاركة كروت الكافيه.",
+        reqEn: "Invite 50 founders and talents to use the live site, post content, and share Café Passes.",
+        stepsAr: [
+          "ابعت اللينك المباشر لـ 30 مؤسس ستارت أب و 20 شاب عندهم بورتفوليو.",
+          "شجعهم يشيروا كارت الكافيه على LinkedIn.",
+          "اجمع آراءهم في فورم سريع."
+        ],
+        stepsEn: [
+          "Share live link with 30 startup founders and 20 talents.",
+          "Encourage Café Pass sharing on LinkedIn.",
+          "Collect quick feedback from early adopters."
+        ],
+        outputsAr: [
+          "أول 50 مستخدم نشط على الموقع الحقيقي.",
+          "أرقام تفاعل حقيقية تتحط في الـ Pitch Deck."
+        ],
+        outputsEn: [
+          "First 50 active users on the live web app.",
+          "Real traction metrics for the Pitch Deck."
+        ],
+        prepAr: "حدث شريحة الأرقام في الـ Pitch Deck.",
+        prepEn: "Update Traction slide with live Beta numbers.",
+        resAr: "إدارة الإطلاق التجريبي (Beta Launch)",
+        resEn: "Beta Launch Execution Guide"
+      },
+      {
+        id: "W5-T5-B", week: 5, track: "T5", assignee: "Lead", comp: "BIZ",
+        deadlineAr: "الأسبوع 5 - يوم 5", deadlineEn: "Week 5 - Day 5",
+        titleAr: "تجميع ملف التسليم النهائي وفيديو الديمو (90 ثانية)",
+        titleEn: "Compile Final Submission Package & 90-Second Demo Video",
+        whyAr: "بيجمع كل شغل التيم في ملف واحد شيك جاهز للمناقشة والتقديم لأي مسابقة أو حاضنة أعمال.",
+        whyEn: "Packages the live link, Pitch Deck, Neural Net report, and demo video into one clean submission.",
+        reqAr: "تسجيل فيديو ديمو 90 ثانية وتجميع اللينك والـ Pitch Deck وتقرير النيورال نتورك ووثيقة رؤية 2030.",
+        reqEn: "Record a 90s walkthrough video and organize Live URL, Pitch Deck, Neural Net report, and Vision 2030 doc.",
+        stepsAr: [
+          "سجل فيديو 90 ثانية بيعرض رحلة اليوزر كاملة في الموقع.",
+          "حط اللينك المباشر، الـ Pitch Deck، تقرير الـ Neural Network، ووثيقة الـ Security في فولدر واحد منظم.",
+          "راجع مع التيم الإجابة على الأسئلة المتوقعة."
+        ],
+        stepsEn: [
+          "Record a 90-second video showcasing the full user journey.",
+          "Organize Live URL, Pitch Deck, Neural Network report, and Security Roadmap in one folder.",
+          "Run final Q&A prep with the whole team."
+        ],
+        outputsAr: [
+          "فيديو ديمو 90 ثانية.",
+          "ملف تسليم نهائي شامل كل مخرجات التراكات الخمسة."
+        ],
+        outputsEn: [
+          "90-second product demo video.",
+          "Complete final submission package across all 5 tracks."
+        ],
+        prepAr: "جاهزين للمناقشة والإطلاق!",
+        prepEn: "Ready for defense and launch!",
+        resAr: "تسجيل فيديو ديمو احترافي (Loom / OBS)",
+        resEn: "Recording Product Demos (Loom / OBS)"
+      }
+    ];
+
+    function renderPillars() {
+      const container = document.getElementById('pillars-grid-container');
+      const activeComp = document.getElementById('filter-comp')?.value || 'ALL';
+
+      container.innerHTML = componentPillars.map(p => {
+        const isActive = activeComp === p.id ? 'active-comp' : '';
+        return `
+          <div class="pillar-card ${isActive}" onclick="selectCompFilter('${p.id}')">
+            <div>
+              <div class="pillar-top">
+                <span class="code-chip">${p.icon}</span>
+                <span class="pillar-badge ${p.badgeClass}">${currentLang === 'ar' ? p.badgeAr : p.badgeEn}</span>
+              </div>
+              <div class="pillar-title">${currentLang === 'ar' ? p.titleAr : p.titleEn}</div>
+              <div class="pillar-desc">${currentLang === 'ar' ? p.descAr : p.descEn}</div>
+            </div>
+            <div class="pillar-where">${currentLang === 'ar' ? p.whereAr : p.whereEn}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectCompFilter(compId) {
+      const sel = document.getElementById('filter-comp');
+      sel.value = (sel.value === compId) ? 'ALL' : compId;
+      renderTasks();
+    }
+
+    function renderTracksOverview() {
+      const container = document.getElementById('tracks-overview-container');
+      const selectedTrack = document.getElementById('filter-track')?.value || 'ALL';
+      const s = uiStrings[currentLang];
+
+      container.innerHTML = tracksMeta.map(t => {
+        const trackTasks = tasksData.filter(task => task.track === t.id);
+        const doneCount = trackTasks.filter(task => completedTasks[task.id]).length;
+        const isActive = selectedTrack === t.id ? 'active' : '';
+        return `
+          <div class="track-mini-card ${isActive}" onclick="selectTrackFilter('${t.id}')">
+            <div class="track-mini-top">
+              <span class="code-chip">${t.icon}</span>
+              <span class="track-badge">${t.paired ? s.pairBadge : s.soloBadge}</span>
+            </div>
+            <div class="track-mini-title">${currentLang === 'ar' ? t.ar : t.en}</div>
+            <div class="track-mini-sub">${currentLang === 'ar' ? t.subAr : t.subEn}</div>
+            <div style="margin-top:0.55rem; font-size:0.76rem; font-weight:800; color:${isActive ? 'var(--caramel-light)' : 'var(--matcha)'};">
+              ${doneCount} / ${trackTasks.length} ${currentLang === 'ar' ? 'خلص' : 'Done'}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectTrackFilter(trackId) {
+      const select = document.getElementById('filter-track');
+      select.value = (select.value === trackId) ? 'ALL' : trackId;
+      renderTasks();
+    }
+
+    function populateFilters() {
+      const s = uiStrings[currentLang];
+      const trackSel = document.getElementById('filter-track');
+      const weekSel = document.getElementById('filter-week');
+      const compSel = document.getElementById('filter-comp');
+      const memberSel = document.getElementById('filter-member');
+      const statusSel = document.getElementById('filter-status');
+
+      const prevTrack = trackSel.value || 'ALL';
+      const prevWeek = weekSel.value || 'ALL';
+      const prevComp = compSel.value || 'ALL';
+      const prevMember = memberSel.value || 'ALL';
+      const prevStatus = statusSel.value || 'ALL';
+
+      trackSel.innerHTML = `<option value="ALL">${s.allTracks}</option>` +
+        tracksMeta.map(t => `<option value="${t.id}">${currentLang === 'ar' ? t.ar : t.en}</option>`).join('');
+
+      weekSel.innerHTML = `<option value="ALL">${s.allWeeks}</option>` +
+        weeksMeta.map(w => `<option value="${w.week}">${currentLang === 'ar' ? w.ar.split(':')[0] : w.en.split(':')[0]}</option>`).join('');
+
+      compSel.innerHTML = `<option value="ALL">${s.allComps}</option>` +
+        componentPillars.map(c => `<option value="${c.id}">${currentLang === 'ar' ? c.titleAr : c.titleEn}</option>`).join('');
+
+      memberSel.innerHTML = `
+        <option value="ALL">${s.allMembers}</option>
+        <option value="A">${s.memberA}</option>
+        <option value="B">${s.memberB}</option>
+        <option value="Lead">${s.memberLead}</option>
+      `;
+
+      statusSel.innerHTML = `
+        <option value="ALL">${s.allStatus}</option>
+        <option value="PENDING">${s.statusPending}</option>
+        <option value="DONE">${s.statusDone}</option>
+      `;
+
+      trackSel.value = prevTrack;
+      weekSel.value = prevWeek;
+      compSel.value = prevComp;
+      memberSel.value = prevMember;
+      statusSel.value = prevStatus;
+    }
+
+    function updateProgress() {
+      const total = tasksData.length;
+      const done = tasksData.filter(t => completedTasks[t.id]).length;
+      const pct = Math.round((done / total) * 100);
+      document.getElementById('overall-progress-fill').style.width = pct + '%';
+      document.getElementById('overall-progress-text').textContent = `${pct}% (${done} / ${total})`;
+      renderTracksOverview();
+    }
+
+    function toggleTask(id) {
+      completedTasks[id] = !completedTasks[id];
+      localStorage.setItem('startup_cafe_v2_done', JSON.stringify(completedTasks));
+      updateProgress();
+      renderTasks();
+    }
+
+    function resetProgress() {
+      const msg = currentLang === 'ar'
+        ? 'متأكد إنك عايز تصفر كل علامات الإنجاز؟'
+        : 'Reset all completed task checkboxes?';
+      if (confirm(msg)) {
+        completedTasks = {};
+        localStorage.removeItem('startup_cafe_v2_done');
+        updateProgress();
+        renderTasks();
+      }
+    }
+
+    function getCompBadge(compId) {
+      const map = {
+        NN: { cls: 'badge-nn', ar: 'Neural Network (مشروع المادة)', en: 'Neural Network' },
+        CLS: { cls: 'badge-cls', ar: 'Classification', en: 'Classification' },
+        IMG: { cls: 'badge-img', ar: 'Image Processing & Tags', en: 'Image Processing' },
+        JS: { cls: 'badge-js', ar: 'Frontend JS / React', en: 'Frontend JS' }
+      };
+      if (!map[compId]) return '';
+      const item = map[compId];
+      return `<span class="tag-comp ${item.cls}">${currentLang === 'ar' ? item.ar : item.en}</span>`;
+    }
+
+    function renderTasks() {
+      const s = uiStrings[currentLang];
+      const trackFilter = document.getElementById('filter-track').value;
+      const weekFilter = document.getElementById('filter-week').value;
+      const compFilter = document.getElementById('filter-comp').value;
+      const memberFilter = document.getElementById('filter-member').value;
+      const statusFilter = document.getElementById('filter-status').value;
+      const query = document.getElementById('search-input').value.trim().toLowerCase();
+
+      renderPillars();
+      renderTracksOverview();
+
+      const filtered = tasksData.filter(t => {
+        if (trackFilter !== 'ALL' && t.track !== trackFilter) return false;
+        if (weekFilter !== 'ALL' && String(t.week) !== weekFilter) return false;
+        if (compFilter !== 'ALL' && t.comp !== compFilter) return false;
+        if (memberFilter !== 'ALL' && t.assignee !== memberFilter) return false;
+        const isDone = !!completedTasks[t.id];
+        if (statusFilter === 'DONE' && !isDone) return false;
+        if (statusFilter === 'PENDING' && isDone) return false;
+
+        if (query) {
+          const haystack = [
+            t.id, t.titleAr, t.titleEn, t.reqAr, t.reqEn, t.whyAr, t.whyEn,
+            t.resAr, t.resEn, ...t.stepsAr, ...t.stepsEn, ...t.outputsAr, ...t.outputsEn
+          ].join(' ').toLowerCase();
+          if (!haystack.includes(query)) return false;
+        }
+        return true;
+      });
+
+      const container = document.getElementById('tasks-container');
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="empty-state">${s.emptyState}</div>`;
+        return;
+      }
+
+      let html = '';
+      weeksMeta.forEach(w => {
+        const weekTasks = filtered.filter(t => t.week === w.week);
+        if (weekTasks.length === 0) return;
+
+        html += `
+          <div class="week-section">
+            <div class="week-header">
+              <div class="week-title">${currentLang === 'ar' ? w.ar : w.en}</div>
+              <div class="week-goal">${currentLang === 'ar' ? w.goalAr : w.goalEn}</div>
+            </div>
+            <div class="tasks-grid">
+              ${weekTasks.map(t => {
+                const trackObj = tracksMeta.find(tr => tr.id === t.track);
+                const isDone = !!completedTasks[t.id];
+                const assigneeLabel = t.assignee === 'A' ? s.memberA : (t.assignee === 'B' ? s.memberB : s.memberLead);
+                const steps = currentLang === 'ar' ? t.stepsAr : t.stepsEn;
+                const outputs = currentLang === 'ar' ? t.outputsAr : t.outputsEn;
+
+                return `
+                  <article class="task-card ${isDone ? 'completed' : ''}">
+                    <div class="task-card-header">
+                      <div>
+                        <div class="task-tags">
+                          <span class="tag-id">${t.id}</span>
+                          <span class="tag-track">${currentLang === 'ar' ? trackObj.ar.split(':')[0] : trackObj.en.split(':')[0]}</span>
+                          <span class="tag-assignee">${assigneeLabel}</span>
+                          <span class="tag-deadline">${currentLang === 'ar' ? t.deadlineAr : t.deadlineEn}</span>
+                          ${getCompBadge(t.comp)}
+                        </div>
+                        <h3 class="task-title">${currentLang === 'ar' ? t.titleAr : t.titleEn}</h3>
+                      </div>
+                      <label class="check-wrap">
+                        <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleTask('${t.id}')" />
+                        <span>${s.doneCheckbox}</span>
+                      </label>
+                    </div>
+
+                    <div class="why-box">
+                      <strong>${s.lblWhy}</strong> ${currentLang === 'ar' ? t.whyAr : t.whyEn}
+                    </div>
+
+                    <div class="detail-block">
+                      <div class="detail-label">${s.lblRequired}</div>
+                      <div class="detail-text">${currentLang === 'ar' ? t.reqAr : t.reqEn}</div>
+                    </div>
+
+                    <div class="detail-block">
+                      <div class="detail-label">${s.lblSteps}</div>
+                      <ol class="steps-list">
+                        ${steps.map(st => `<li>${st}</li>`).join('')}
+                      </ol>
+                    </div>
+
+                    <div class="output-block">
+                      <div class="detail-label">${s.lblOutput}</div>
+                      <ul class="output-list">
+                        ${outputs.map(out => `<li>${out}</li>`).join('')}
+                      </ul>
+                    </div>
+
+                    <div class="prep-box">
+                      <strong>${s.lblPrep}</strong> ${currentLang === 'ar' ? t.prepAr : t.prepEn}
+                    </div>
+
+                    <div class="resources-box">
+                      <strong>${s.lblResources}</strong> ${currentLang === 'ar' ? t.resAr : t.resEn}
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function applyLanguageStrings() {
+      const s = uiStrings[currentLang];
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+      document.getElementById('ui-brand-title').textContent = s.brandTitle;
+      document.getElementById('ui-brand-sub').textContent = s.brandSub;
+      document.getElementById('ui-reset-btn').textContent = s.resetBtn;
+      document.getElementById('ui-lang-btn').textContent = s.langBtn;
+      document.getElementById('ui-philosophy-title').textContent = s.philosophyTitle;
+      document.getElementById('ui-philosophy-sub').textContent = s.philosophySub;
+      document.getElementById('ui-philosophy-desc').textContent = s.philosophyDesc;
+      document.getElementById('ui-pillars-row').innerHTML = s.pillars.map(p => `<span class="pill">${p}</span>`).join('');
+      document.getElementById('ui-security-note').innerHTML = s.securityNote;
+      document.getElementById('ui-progress-title').textContent = s.progressTitle;
+      document.getElementById('ui-progress-label').textContent = s.progressLabel;
+      document.getElementById('ui-stat-tracks').textContent = s.statTracks;
+      document.getElementById('ui-stat-tasks').textContent = s.statTasks;
+      document.getElementById('ui-stat-pillars').textContent = s.statPillars;
+      document.getElementById('ui-stat-platform').textContent = s.statPlatform;
+      document.getElementById('ui-map-title').textContent = s.mapTitle;
+      document.getElementById('ui-map-sub').textContent = s.mapSub;
+      document.getElementById('search-input').placeholder = s.searchPlaceholder;
+      document.getElementById('ui-footer').textContent = s.footer;
+
+      populateFilters();
+      updateProgress();
+      renderTasks();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      applyLanguageStrings();
+    }
+
+    applyLanguageStrings();
+  </script>
+</body>
+</html>
