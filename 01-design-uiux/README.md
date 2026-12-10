@@ -1,5 +1,9 @@
-# Track 1: UI/UX & Branding
+# Coffee Corner (front-end prototype)
 
-- `brand-tokens.json`: أكواد ألوان الكافيه والخطوط المعتمدة.
-- `wireframes/`: ملفات تخطيط الشاشات.
-- `assets/`: اللوجو ورسومات شخصية الباريستا بصيغة SVG.
+Requires Node.js 18+. From this folder:
+
+    npm install
+    npm run dev      # open http://localhost:5173
+
+Do NOT open index.html by double-click: the app is a Vite project and shows a blank page without the dev server.
+For a production build: `npm run build && npm run preview`.
