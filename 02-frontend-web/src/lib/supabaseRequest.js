@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 
-// بيعمل اتصال بـ Supabase بصلاحيات المستخدم اللي بعت الطلب (فالـ RLS يفضل شغال)
-export async function getUserClient(request) {
+// بيتحقق من التوكن ويرجّع { supabase, user } أو null
+export async function authenticate(request) {
   const header = request.headers.get('authorization') || '';
   const token = header.startsWith('Bearer ') ? header.slice(7) : null;
   if (!token) return null;
@@ -17,5 +17,11 @@ export async function getUserClient(request) {
 
   const { data, error } = await supabase.auth.getUser(token);
   if (error || !data.user) return null;
-  return supabase;
+  return { supabase, user: data.user };
+}
+
+// للتوافق مع الكود القديم (pulse)
+export async function getUserClient(request) {
+  const auth = await authenticate(request);
+  return auth ? auth.supabase : null;
 }
